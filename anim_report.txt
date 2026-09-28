@@ -1,0 +1,270 @@
+Eragon .wad container analysis
+======================================================================
+file              : C:\Program Files (x86)\R.G. Element Arts\Eragon\worlds\BrCamp.wad
+file size         : 0x163B2E0 (23311072)  [header says 0x163B2E0]
+magic             : b'wad\x00pc\x00\x00'  version=1
+numFiles(directory): 631
+
+wad header fields (u32 @ offset):
+   0x08 = 0x1 (1)
+   0x0C = 0x163B2E0 (23311072)
+   0x1C = 0x277 (631)
+   0x20 = 0x277 (631)
+   0x24 = 0x2C (44)
+   0x28 = 0x13E4 (5092)
+   0x30 = 0x13E4 (5092)
+   0x34 = 0x1 (1)
+   0x38 = 0x13F4 (5108)
+   0x3C = 0x2 (2)
+
+Resource record format (16 bytes at library offset):
+   +0 u32 typeflag  : 0x1000 (64-aligned chunk) | 0x10 (packed) | 0x80
+   +4 u32 size      : byte length of the resource block
+   +8 u32 offset    : absolute file offset where the block begins
+  +12 u32 0         : always 0 (validated on all 631 records)
+
+Resource inventory (631 records):
+     460  b'adat'
+      42  audio (AC marker)
+      33  texture (PCPB container)
+      31  texture (DDS container)
+      22  data (DBDB)
+       9  table (TBLB)
+       7  terrain/chunk bank
+       7  b'aniz'
+       4  mesh/skin (BSH)
+       3  audio (A1 marker)
+       3  cinematic (BRXB)
+       2  audio bank (AMP)
+       2  playlist (PLY)
+       1  padding
+       1  script (SCT)
+       1  archive?
+       1  navmesh
+       1  obstacle (OBSS)
+       1  b'\x00\x00\x01\x00'
+
+======================================================================
+ANIMATION BANKS (ANIZ) -- skeleton + anim clips
+======================================================================
+
+---- ANIZ block @0x7D000  size=0x17D38  character=Eragon ----
+   aniz hdr: magic=b'aniz' version+0x1f20007 0x80010 hier_off=0x40
+            block_size=0x17D38 ptr5=0x16BA8 ptr6=0x17570
+   hier sub-block @0x7D040:
+      magic=b'hier' field1=9 (const 9)
+      BONE_COUNT (word2) = 86
+      bind-data offset   = +0x40 (0x7D080)
+      parent-array off   = +0x40C0 (0x81100)
+      'skel' node off    = +0x4118 (0x81158)
+      tail/idx table off = +0x46C4
+      parent array (86 entries): first 24 = [0, 1, 2, 2, 2, 5, 6, 6, 6, 9, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10]
+      'skel' marker @0x81158: b'skel\x00\x00\x00>'
+
+---- ANIZ block @0x47B000  size=0x15478  character=Murtagh ----
+   aniz hdr: magic=b'aniz' version+0x1f20007 0xd0010 hier_off=0x40
+            block_size=0x15478 ptr5=0x141A8 ptr6=0x14CB0
+   hier sub-block @0x47B040:
+      magic=b'hier' field1=9 (const 9)
+      BONE_COUNT (word2) = 86
+      bind-data offset   = +0x40 (0x47B080)
+      parent-array off   = +0x40C0 (0x47F100)
+      'skel' node off    = +0x4118 (0x47F158)
+      tail/idx table off = +0x4788
+      parent array (86 entries): first 24 = [0, 1, 2, 2, 2, 5, 6, 6, 6, 9, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10]
+      'skel' marker @0x47F158: b'skel\x00\x00\x00>'
+
+---- ANIZ block @0x781000  size=0x6200  character=Saphira ----
+   aniz hdr: magic=b'aniz' version+0x1f20007 0x10 hier_off=0x40
+            block_size=0x6200 ptr5=0x5270 ptr6=0x5A38
+   hier sub-block @0x781040:
+      magic=b'hier' field1=9 (const 9)
+      BONE_COUNT (word2) = 97
+      bind-data offset   = +0x40 (0x781080)
+      parent-array off   = +0x4900 (0x785940)
+      'skel' node off    = +0x4964 (0x7859A4)
+      tail/idx table off = +0x4CD8
+      parent array (97 entries): first 24 = [0, 1, 2, 2, 4, 5, 5, 5, 5, 5, 5, 11, 12, 13, 14, 14, 14, 14, 18, 17, 16, 15, 10, 23]
+      'skel' marker @0x7859A4: b'skel\x00\x00\x00\x00'
+
+---- ANIZ block @0x93D000  size=0xEB00  character=Urgal ----
+   aniz hdr: magic=b'aniz' version+0x1f20007 0x10 hier_off=0x40
+            block_size=0xEB00 ptr5=0xDB70 ptr6=0xE338
+   hier sub-block @0x93D040:
+      magic=b'hier' field1=9 (const 9)
+      BONE_COUNT (word2) = 59
+      bind-data offset   = +0x40 (0x93D080)
+      parent-array off   = +0x2C80 (0x93FCC0)
+      'skel' node off    = +0x2CBC (0x93FCFC)
+      tail/idx table off = +0x32D8
+      parent array (59 entries): first 24 = [0, 1, 2, 2, 4, 5, 5, 5, 5, 9, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 22, 12]
+      'skel' marker @0x93FCFC: b'skel\x00\x00\x00\x00'
+
+---- ANIZ block @0xA93000  size=0xE100  character=Urgal ----
+   aniz hdr: magic=b'aniz' version+0x1f20007 0x10 hier_off=0x40
+            block_size=0xE100 ptr5=0xD170 ptr6=0xD938
+   hier sub-block @0xA93040:
+      magic=b'hier' field1=9 (const 9)
+      BONE_COUNT (word2) = 59
+      bind-data offset   = +0x40 (0xA93080)
+      parent-array off   = +0x2C80 (0xA95CC0)
+      'skel' node off    = +0x2CBC (0xA95CFC)
+      tail/idx table off = +0x32D8
+      parent array (59 entries): first 24 = [0, 1, 2, 2, 4, 5, 5, 5, 5, 9, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 22, 12]
+      'skel' marker @0xA95CFC: b'skel\x00\x00\x00\x00'
+
+---- ANIZ block @0xBD5000  size=0xE840  character=Urgal ----
+   aniz hdr: magic=b'aniz' version+0x1f20007 0x10 hier_off=0x40
+            block_size=0xE840 ptr5=0xD8B0 ptr6=0xE078
+   hier sub-block @0xBD5040:
+      magic=b'hier' field1=9 (const 9)
+      BONE_COUNT (word2) = 59
+      bind-data offset   = +0x40 (0xBD5080)
+      parent-array off   = +0x2C80 (0xBD7CC0)
+      'skel' node off    = +0x2CBC (0xBD7CFC)
+      tail/idx table off = +0x32D8
+      parent array (59 entries): first 24 = [0, 1, 2, 2, 4, 5, 5, 5, 5, 9, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 22, 12]
+      'skel' marker @0xBD7CFC: b'skel\x00\x00\x00\x00'
+
+---- ANIZ block @0xD0F000  size=0xC040  character=UrgalMarksman ----
+   aniz hdr: magic=b'aniz' version+0x1f20007 0x10 hier_off=0x40
+            block_size=0xC040 ptr5=0xB0B0 ptr6=0xB878
+   hier sub-block @0xD0F040:
+      magic=b'hier' field1=9 (const 9)
+      BONE_COUNT (word2) = 59
+      bind-data offset   = +0x40 (0xD0F080)
+      parent-array off   = +0x2C80 (0xD11CC0)
+      'skel' node off    = +0x2CBC (0xD11CFC)
+      tail/idx table off = +0x32D8
+      parent array (59 entries): first 24 = [0, 1, 2, 2, 4, 5, 5, 5, 5, 9, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 22, 12]
+      'skel' marker @0xD11CFC: b'skel\x00\x00\x00\x00'
+
+======================================================================
+ANIM CLIP FORMAT (ANIM sub-blocks inside each ANIZ)
+======================================================================
+   Every ANIM clip shares this fixed header (all u32 little-endian):
+      +0x00  'anim'          magic
+      +0x04  version = 8     (all 1000 clips)
+      +0x08  duration/data   (e.g. 0x7AE=1966, 0x3C6=966)
+      +0x10  numChannels     (2..7; mostly 2)
+      +0x14  presence flag   (0 or 10)
+      +0x18  style/freq      (0, 15, 600, 16, ...)
+      +0x1C  block byte size (eg 0xE8=232); all within 100..20000
+      +0x24  TRACK AREA offset = 0xB0 (176) constant
+      +0x2C  track-count     (0..21) number of (bone,channel) records
+      +0x30  +0x34           sub-segment byte offsets; +0x30 = start of the
+                             per-bone channel-record area (varies per clip)
+      +0x38  link / -1       mostly 0xFFFFFFFF
+      +0x3C  flags / 100
+      +0x40..+0x5C  8 floats (base transform / extents)
+      +0x60..+0x68  {0, len?, hash}
+      +0x6C  NUL-terminated clip name
+      +0x30(+0xB0..) per-bone channel-reference records:
+             u16 boneIdx | u16 channelType(4/8/0) | u32 value(-1 = chain end)
+
+   Eragon: 220 anim clips @0x7D000
+   Murtagh: 191 anim clips @0x47B000
+   Saphira: 7 anim clips @0x781000
+   Urgal: 153 anim clips @0x93D000
+   Urgal: 152 anim clips @0xA93000
+   Urgal: 155 anim clips @0xBD5000
+   UrgalMarksman: 122 anim clips @0xD0F000
+
+CLIP SUMMARY (first 40, all 1000 parsed):
+   bank      offset    name                              size chan   trk
+   Eragon    0x81740   EragonReadySword                   232    3     2
+   Eragon    0x81840   EragonWalkSword                    316    3     5
+   Eragon    0x81980   EragonWalkSword                    232    3     2
+   Eragon    0x81a80   EragonRunSword                     288    3     4
+   Eragon    0x81bc0   EragonGetHitForwardSmall           336    2     5
+   Eragon    0x81d40   EragonGetHitBackwardSmall          336    2     5
+   Eragon    0x81ec0   EragonGetHitForwardMedium          336    2     5
+   Eragon    0x82040   EragonGetHitBackwardMedium         336    2     5
+   Eragon    0x821c0   EragonGetHitForwardLarge           336    2     5
+   Eragon    0x82340   EragonGetHitBackwardLarge          336    2     5
+   Eragon    0x824c0   EragonGetHitForwardHuge            440    2     8
+   Eragon    0x82680   EragonGetHitBackwardHuge           412    2     7
+   Eragon    0x82840   EragonGetHitForwardAirborne        440    2     8
+   Eragon    0x82a00   EragonGetHitBackwardAirborne       412    2     7
+   Eragon    0x82bc0   EragonKnockedDownBack              440    2     8
+   Eragon    0x82d80   EragonKnockedDownFront             412    2     7
+   Eragon    0x82f40   EragonGetHitKnockForward           364    2     6
+   Eragon    0x830c0   EragonGetHitKnockBackward          392    2     7
+   Eragon    0x83280   EragonDeath1                       328    3     4
+   Eragon    0x83400   EragonGetUpfromProne               288    3     4
+   Eragon    0x83540   EragonProneParryAttack             392    3     7
+   Eragon    0x83700   EragonAttackX                      692    2    17
+   Eragon    0x839c0   EragonAttackXOKnockback            664    2    16
+   Eragon    0x83c80   EragonAttackXX                     692    2    17
+   Eragon    0x83f40   EragonAttackXXX                    664    2    16
+   Eragon    0x84200   EragonAttackXOLightning            656    2    15
+   Eragon    0x844c0   EragonAttackXXXX                   692    2    17
+   Eragon    0x84780   EragonAttackXXXXX                  664    2    16
+   Eragon    0x84a40   EragonSwordStrongO                 748    2    19
+   Eragon    0x84d40   EragonParrySwordQuickX             524    2    11
+   Eragon    0x84f80   EragonSwordKill                    444    2     6
+   Eragon    0x85140   EragonSwordStrongOO                692    2    17
+   Eragon    0x85400   EragonAttackXOBlockBreaking        664    2    16
+   Eragon    0x856c0   EragonParryFrontRecoilA            288    2     4
+   Eragon    0x85800   EragonParryFrontRecoilB            288    2     4
+   Eragon    0x85940   EragonParryFrontRecoilC            288    2     4
+   Eragon    0x85a80   EragonParryFrontRecoilD            288    2     4
+   Eragon    0x85bc0   EragonParryBackRecoilA             288    2     4
+   Eragon    0x85d00   EragonParryBackRecoilB             288    2     4
+   Eragon    0x85e40   EragonParryBackRecoilC             288    2     4
+
+======================================================================
+PER-BONE CHANNEL-RECORD DETAIL (illustrative clips)
+======================================================================
+   clip 'EragonReadySword' @0x81740  size=232  count(hdr)=2  records(scanned)=2
+      records (boneIdx, channelType, value):
+         bone=  1  channel=4  value=4294967295 (0xFFFFFFFF)
+         bone= 42  channel=8  value=0 (0x0)
+   clip 'EragonWalkSword' @0x81840  size=316  count(hdr)=5  records(scanned)=5
+      records (boneIdx, channelType, value):
+         bone=  1  channel=4  value=4294967295 (0xFFFFFFFF)
+         bone= 42  channel=8  value=0 (0x0)
+         bone= 18  channel=4  value=232 (0xE8)
+         bone= 19  channel=4  value=232 (0xE8)
+         bone= 18  channel=4  value=232 (0xE8)
+   clip 'EragonRunSword' @0x81A80  size=288  count(hdr)=4  records(scanned)=4
+      records (boneIdx, channelType, value):
+         bone=  1  channel=4  value=4294967295 (0xFFFFFFFF)
+         bone= 42  channel=8  value=0 (0x0)
+         bone= 18  channel=4  value=232 (0xE8)
+         bone= 19  channel=4  value=232 (0xE8)
+   clip 'EragonGetHitForwardSmall' @0x81BC0  size=336  count(hdr)=5  records(scanned)=5
+      records (boneIdx, channelType, value):
+         bone= 18  channel=4  value=128 (0x80)
+         bone=  1  channel=4  value=4294967295 (0xFFFFFFFF)
+         bone= 42  channel=8  value=0 (0x0)
+         bone=  4  channel=4  value=3 (0x3)
+         bone= 19  channel=4  value=128 (0x80)
+
+======================================================================
+ADAT (animation event-script) blocks -- 460 found
+======================================================================
+   ADAT payload is a bytecode/event stream (timestamps + opcodes), NOT
+   skeletal keyframes. Its header (u32): 'adat', version, then script data.
+   Example header bytes of first ADAT: 'adat' 03 00 00 00 D4 03 00 00 ...
+   ADAT @0x4000: magic=b'adat' ver=3 w2=0x3D4
+   ADAT @0x196000: magic=b'adat' ver=3 w2=0x2148
+   ADAT @0x3E1000: magic=b'adat' ver=3 w2=0x32EC
+   ADAT @0x693000: magic=b'adat' ver=3 w2=0x9AB4
+   ADAT @0x69D000: magic=b'adat' ver=3 w2=0x5B74
+
+======================================================================
+OBSERVATIONS ON KEYFRAME STORAGE
+======================================================================
+   * The ANIM clips are small (100..20000 bytes, most ~256-400) and encode a
+     *sparse* set of per-bone channel references (u16 boneIdx + u16 channelType
+     + u32 value). value==0xFFFFFFFF marks a chain end; other values are
+     reference/link indices, not raw pose floats.
+   * Full-body sampled poses / bind matrices live in the ANIZ 'hier' sub-block
+     (per-bone 4x3 bind matrices) and in the large 64-aligned NM40 banks that
+     immediately precede each ANIZ bank (7 NM40 == 7 ANIZ). Those NM40 blocks
+     are the candidate dense keyframe pools.
+   * Bone indices referenced by clips (e.g. 1,11,12,13,18,19,20,25,42,43...) are
+     < the ANIZ bone count (59..97), consistent with a single global skeleton
+     per ANIZ bank indexed by 0-based ints (no names stored; parent-array only).
+

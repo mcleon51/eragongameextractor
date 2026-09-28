@@ -1,0 +1,975 @@
+======================================================================
+Eragon BrCamp.wad - OBJ Records
+======================================================================
+
+Total OBJ records: 2373
+Type classes: 17
+
+----------------------------------------------------------------------
+Type 0xA57CCC31 (563 records)
+----------------------------------------------------------------------
+
+  SCT+0x0296C4  guid=ac8d846423ae424f  size=100
+    name: Urg_Camp05_PathB_Obj07
+    type: Path_waypoint
+    pos:  (62.358, 266.056, -35.605)
+    extra: {'f14': 50752, 'f18': '0x01900000'}
+    f14=0x0000C640  f18=0x01900000  f1C=0x00000000
+
+  SCT+0x029728  guid=ac8d8464a9818e6d  size=100
+    name: Urg_Camp05_PathA_Obj07
+    type: Path_waypoint
+    pos:  (69.935, 267.541, -35.886)
+    extra: {'f14': 50752, 'f18': '0x01900000'}
+    f14=0x0000C640  f18=0x01900000  f1C=0x00000000
+
+  SCT+0x02978C  guid=ac8d84642865fc52  size=100
+    name: Urg_Camp05_PathA_Obj06
+    type: Path_waypoint
+    pos:  (69.935, 267.541, -35.886)
+    extra: {'f14': 50752, 'f18': '0x01900000'}
+    f14=0x0000C640  f18=0x01900000  f1C=0x00000000
+
+  SCT+0x0297F0  guid=ac8d846422b39455  size=100
+    name: Urg_Camp05_PathB_Obj06
+    type: Path_waypoint
+    pos:  (62.358, 266.056, -35.605)
+    extra: {'f14': 50752, 'f18': '0x01900000'}
+    f14=0x0000C640  f18=0x01900000  f1C=0x00000000
+
+  SCT+0x029854  guid=ac8d8464a1b5bdd8  size=100
+    name: Urg_Camp05_PathB_Obj05
+    type: Path_waypoint
+    pos:  (62.358, 266.056, -35.605)
+    extra: {'f14': 50752, 'f18': '0x01900000'}
+    f14=0x0000C640  f18=0x01900000  f1C=0x00000000
+
+  SCT+0x0298B8  guid=ac8d8464e036521a  size=100
+    name: Urg_Camp05_PathB_Obj04
+    type: Path_waypoint
+    pos:  (47.661, 271.535, -35.792)
+    extra: {'f14': 50752, 'f18': '0x01900000'}
+    f14=0x0000C640  f18=0x01900000  f1C=0x00000000
+
+  SCT+0x02991C  guid=ac8d84647f771c3b  size=100
+    name: Urg_Camp05_PathB_Obj03
+    type: Path_waypoint
+    pos:  (27.633, 269.080, -35.620)
+    extra: {'f14': 50752, 'f18': '0x01900000'}
+    f14=0x0000C640  f18=0x01900000  f1C=0x00000000
+
+  SCT+0x029980  guid=ac8d8464ce9781cb  size=100
+    name: Urg_Camp05_PathB_Obj02
+    type: Path_waypoint
+    pos:  (4.562, 282.010, -36.597)
+    extra: {'f14': 50752, 'f18': '0x01900000'}
+    f14=0x0000C640  f18=0x01900000  f1C=0x00000000
+
+  SCT+0x0299E4  guid=ac8d8464f527b413  size=100
+    name: Urg_Camp05_PathB_Obj01
+    type: Path_waypoint
+    pos:  (8.720, 315.449, -39.490)
+    extra: {'f14': 50752, 'f18': '0x01900000'}
+    f14=0x0000C640  f18=0x01900000  f1C=0x00000000
+
+  SCT+0x029A48  guid=ac8d8464e756b345  size=100
+    name: Urg_Camp05_PathA_Obj05
+    type: Path_waypoint
+    pos:  (69.935, 267.541, -35.886)
+    extra: {'f14': 50752, 'f18': '0x01900000'}
+    f14=0x0000C640  f18=0x01900000  f1C=0x00000000
+
+  ... and 553 more records of this type
+
+----------------------------------------------------------------------
+Type 0x04713453 (487 records)
+----------------------------------------------------------------------
+
+  SCT+0x012E60  guid=06b44cd60d1f9932  size=428
+    name: REVIEWED_Camera002_HumanTrigPlane_Camp1
+    type: Camera_dummy
+    pos:  (-45.132, -542.280, 100.000)
+    extra: {'corner2': {'x': -45.132198333740234, 'y': -542.2804565429688, 'z': 60.0}, 'f14': 18352, 'f18': '0x06B00000'}
+    f14=0x000047B0  f18=0x06B00000  f1C=0x00000000
+
+  SCT+0x013530  guid=06b44cd6451a88c5  size=428
+    name: REVIEWED_Camera003_HumanTrigPlane_Camp1
+    type: Camera_dummy
+    pos:  (-130.642, -439.444, 80.000)
+    extra: {'corner2': {'x': -130.64202880859375, 'y': -439.4444885253906, 'z': 40.0}, 'f14': 18352, 'f18': '0x06B00000'}
+    f14=0x000047B0  f18=0x06B00000  f1C=0x00000000
+
+  SCT+0x013AF8  guid=06b44cd60e3739ab  size=428
+    name: REVIEWED_Camera005_HumanTrigPlane_Camp2
+    type: Camera_dummy
+    pos:  (-74.550, -229.931, 83.000)
+    extra: {'corner2': {'x': -74.5500717163086, 'y': -229.9310760498047, 'z': 43.0}, 'f14': 18352, 'f18': '0x06B00000'}
+    f14=0x000047B0  f18=0x06B00000  f1C=0x00000000
+
+  SCT+0x013D00  guid=0dc1ddcc6146ba9a  size=48
+    name: Camera001_CameraDumP014
+    type: Camera_dummy
+    pos:  (-9.000, -285.000, 43.000)
+    extra: {'f14': 21156, 'f18': '0x00C00000'}
+    f14=0x000052A4  f18=0x00C00000  f1C=0x00000000
+
+  SCT+0x013D30  guid=0dc1ddccc3195dcd  size=48
+    name: Camera001_CameraDum014
+    type: Camera_dummy
+    pos:  (-31.000, -298.000, 53.000)
+    extra: {'f14': 21156, 'f18': '0x00C00000'}
+    f14=0x000052A4  f18=0x00C00000  f1C=0x00000000
+
+  SCT+0x013D60  guid=0dc1ddcc78430870  size=48
+    name: Camera001_CameraDumP013
+    type: Camera_dummy
+    pos:  (-42.000, -301.000, 43.000)
+    extra: {'f14': 21156, 'f18': '0x00C00000'}
+    f14=0x000052A4  f18=0x00C00000  f1C=0x00000000
+
+  SCT+0x013D90  guid=0dc1ddccca1c04b8  size=48
+    name: Camera001_CameraDum013
+    type: Camera_dummy
+    pos:  (-64.000, -314.000, 51.179)
+    extra: {'f14': 21156, 'f18': '0x00C00000'}
+    f14=0x000052A4  f18=0x00C00000  f1C=0x00000000
+
+  SCT+0x013DC0  guid=0dc1ddcc0342af5a  size=48
+    name: Camera001_CameraDumP012
+    type: Camera_dummy
+    pos:  (-50.000, -328.000, 43.370)
+    extra: {'f14': 21156, 'f18': '0x00C00000'}
+    f14=0x000052A4  f18=0x00C00000  f1C=0x00000000
+
+  SCT+0x013DF0  guid=0dc1ddcc4d9e572d  size=48
+    name: Camera001_CameraDum012
+    type: Camera_dummy
+    pos:  (-64.000, -350.000, 53.000)
+    extra: {'f14': 21156, 'f18': '0x00C00000'}
+    f14=0x000052A4  f18=0x00C00000  f1C=0x00000000
+
+  SCT+0x013E20  guid=0dc1ddcceb8205a0  size=48
+    name: Camera001_CameraDumP003
+    type: Camera_dummy
+    pos:  (22.000, -528.000, 65.000)
+    extra: {'f14': 21156, 'f18': '0x00C00000'}
+    f14=0x000052A4  f18=0x00C00000  f1C=0x00000000
+
+  ... and 477 more records of this type
+
+----------------------------------------------------------------------
+Type 0xDEADBEEF (464 records)
+----------------------------------------------------------------------
+
+  SCT+0x012744  guid=748e5724958e6c42  size=36
+    name: MessageDlgInstance
+    type: UI_dialog/instance
+    extra: {'f14': 5332, 'f18': '0x00900000'}
+    f14=0x000014D4  f18=0x00900000  f1C=0x00000000
+
+  SCT+0x012768  guid=d1a385a8da58235b  size=36
+    name: BasicDlgInstance
+    type: UI_dialog/instance
+    extra: {'f14': 5856, 'f18': '0x00900000'}
+    f14=0x000016E0  f18=0x00900000  f1C=0x00000000
+
+  SCT+0x01278C  guid=9ad80eb5ebd5b54c  size=36
+    name: SkillDlgInstance
+    type: UI_dialog/instance
+    extra: {'f14': 6168, 'f18': '0x00900000'}
+    f14=0x00001818  f18=0x00900000  f1C=0x00000000
+
+  SCT+0x0127B0  guid=df0e981b5818ad48  size=36
+    name: DeathDlgInstance
+    type: UI_dialog/instance
+    extra: {'f14': 6808, 'f18': '0x00900000'}
+    f14=0x00001A98  f18=0x00900000  f1C=0x00000000
+
+  SCT+0x0127D4  guid=25916801ce987bea  size=36
+    name: PauseDlgInstance
+    type: UI_dialog/instance
+    extra: {'f14': 7752, 'f18': '0x00900000'}
+    f14=0x00001E48  f18=0x00900000  f1C=0x00000000
+
+  SCT+0x0127F8  guid=54928c2f17d2790f  size=36
+    name: GameOptionsDlgInstance
+    type: UI_dialog/instance
+    extra: {'f14': 8132, 'f18': '0x00900000'}
+    f14=0x00001FC4  f18=0x00900000  f1C=0x00000000
+
+  SCT+0x01281C  guid=41ea1dbdcab25929  size=36
+    name: InGameControllerDlgPS2Instance
+    type: UI_dialog/instance
+    extra: {'f14': 8532, 'f18': '0x00900000'}
+    f14=0x00002154  f18=0x00900000  f1C=0x00000000
+
+  SCT+0x012840  guid=0a1eaf82db26a22e  size=36
+    name: InGameControllerDlgXBoxInstance
+    type: UI_dialog/instance
+    extra: {'f14': 9012, 'f18': '0x00900000'}
+    f14=0x00002334  f18=0x00900000  f1C=0x00000000
+
+  SCT+0x012864  guid=e9d029a5b29e58ff  size=36
+    name: ControllerDlgPCInstance
+    type: UI_dialog/instance
+    extra: {'f14': 10620, 'f18': '0x00900000'}
+    f14=0x0000297C  f18=0x00900000  f1C=0x00000000
+
+  SCT+0x012888  guid=f2bb3b030304ea63  size=36
+    name: InGameSelectCardDlgInstance
+    type: UI_dialog/instance
+    extra: {'f14': 11620, 'f18': '0x00900000'}
+    f14=0x00002D64  f18=0x00900000  f1C=0x00000000
+
+  ... and 454 more records of this type
+
+----------------------------------------------------------------------
+Type 0x1893D114 (271 records)
+----------------------------------------------------------------------
+
+  SCT+0x02882C  guid=1d56f10b1cbfc859  size=36
+    name: mSword
+    type: Player_bone/limb
+    extra: {'f14': 48248, 'f18': '0x00920000'}
+    f14=0x0000BC78  f18=0x00920000  f1C=0x00000000
+
+  SCT+0x028850  guid=4612613fd57ca978  size=52
+    name: mFoot
+    type: Player_bone/limb
+    extra: {'f14': 48376, 'f18': '0x00920000'}
+    f14=0x0000BCF8  f18=0x00920000  f1C=0x00000000
+
+  SCT+0x0288C4  guid=1d56f10b1cbfc859  size=36
+    name: mSword
+    type: Player_bone/limb
+    extra: {'f14': 48248, 'f18': '0x00920000'}
+    f14=0x0000BC78  f18=0x00920000  f1C=0x00000000
+
+  SCT+0x0288E8  guid=4612613fd57ca978  size=52
+    name: mFoot
+    type: Player_bone/limb
+    extra: {'f14': 48376, 'f18': '0x00920000'}
+    f14=0x0000BCF8  f18=0x00920000  f1C=0x00000000
+
+  SCT+0x02895C  guid=1d56f10b1cbfc859  size=36
+    name: mSword
+    type: Player_bone/limb
+    extra: {'f14': 48248, 'f18': '0x00920000'}
+    f14=0x0000BC78  f18=0x00920000  f1C=0x00000000
+
+  SCT+0x028980  guid=4612613fd57ca978  size=52
+    name: mFoot
+    type: Player_bone/limb
+    extra: {'f14': 48376, 'f18': '0x00920000'}
+    f14=0x0000BCF8  f18=0x00920000  f1C=0x00000000
+
+  SCT+0x0289F4  guid=1d56f10b1cbfc859  size=36
+    name: mSword
+    type: Player_bone/limb
+    extra: {'f14': 48248, 'f18': '0x00920000'}
+    f14=0x0000BC78  f18=0x00920000  f1C=0x00000000
+
+  SCT+0x028A18  guid=4612613fd57ca978  size=52
+    name: mFoot
+    type: Player_bone/limb
+    extra: {'f14': 48376, 'f18': '0x00920000'}
+    f14=0x0000BCF8  f18=0x00920000  f1C=0x00000000
+
+  SCT+0x028A8C  guid=1d56f10b1cbfc859  size=36
+    name: mSword
+    type: Player_bone/limb
+    extra: {'f14': 48248, 'f18': '0x00920000'}
+    f14=0x0000BC78  f18=0x00920000  f1C=0x00000000
+
+  SCT+0x028AB0  guid=4612613fd57ca978  size=52
+    name: mFoot
+    type: Player_bone/limb
+    extra: {'f14': 48376, 'f18': '0x00920000'}
+    f14=0x0000BCF8  f18=0x00920000  f1C=0x00000000
+
+  ... and 261 more records of this type
+
+----------------------------------------------------------------------
+Type 0x93CA7B3E (161 records)
+----------------------------------------------------------------------
+
+  SCT+0x0156CC  guid=4230ae420d751551  size=84
+    name: Camera017T_Counter_PLY2_OFF
+    type: Camera_trigger
+    extra: {'f14': 23544, 'f18': '0x01500000'}
+    f14=0x00005BF8  f18=0x01500000  f1C=0x00000000
+
+  SCT+0x015720  guid=4230ae42b2e9504e  size=84
+    name: Camera017T_Counter_PLY1_OFF
+    type: Camera_trigger
+    extra: {'f14': 23544, 'f18': '0x01500000'}
+    f14=0x00005BF8  f18=0x01500000  f1C=0x00000000
+
+  SCT+0x015824  guid=4230ae420fb3e896  size=84
+    name: Camera017T_Counter_PLY2_ON
+    type: Camera_trigger
+    extra: {'f14': 23544, 'f18': '0x01500000'}
+    f14=0x00005BF8  f18=0x01500000  f1C=0x00000000
+
+  SCT+0x015878  guid=4230ae42744efd8e  size=84
+    name: Camera017T_Counter_PLY1_ON
+    type: Camera_trigger
+    extra: {'f14': 23544, 'f18': '0x01500000'}
+    f14=0x00005BF8  f18=0x01500000  f1C=0x00000000
+
+  SCT+0x01C230  guid=4230ae42563c4730  size=84
+    name: Camera017BT_Counter_PLY1_OFF
+    type: Camera_trigger
+    extra: {'f14': 23544, 'f18': '0x01500000'}
+    f14=0x00005BF8  f18=0x01500000  f1C=0x00000000
+
+  SCT+0x01C284  guid=4230ae421838f9b1  size=84
+    name: Camera017BT_Counter_PLY1_ON
+    type: Camera_trigger
+    extra: {'f14': 23544, 'f18': '0x01500000'}
+    f14=0x00005BF8  f18=0x01500000  f1C=0x00000000
+
+  SCT+0x01C2D8  guid=4230ae42c9feafc9  size=84
+    name: Camera017BT_Counter_PLY2_OFF
+    type: Camera_trigger
+    extra: {'f14': 23544, 'f18': '0x01500000'}
+    f14=0x00005BF8  f18=0x01500000  f1C=0x00000000
+
+  SCT+0x01C32C  guid=4230ae42cb8d8c26  size=84
+    name: Camera017BT_Counter_PLY2_ON
+    type: Camera_trigger
+    extra: {'f14': 23544, 'f18': '0x01500000'}
+    f14=0x00005BF8  f18=0x01500000  f1C=0x00000000
+
+  SCT+0x02BEFC  guid=4230ae42061f3363  size=84
+    name: Setup2A_Alert_BB_EVENT_On_01_Dead
+    type: Camera_trigger
+    extra: {'f14': 23544, 'f18': '0x01500000'}
+    f14=0x00005BF8  f18=0x01500000  f1C=0x00000000
+
+  SCT+0x02BF50  guid=4230ae422d4496f3  size=84
+    name: Setup2A_Alert_BB_EVENT_On_02_Dead
+    type: Camera_trigger
+    extra: {'f14': 23544, 'f18': '0x01500000'}
+    f14=0x00005BF8  f18=0x01500000  f1C=0x00000000
+
+  ... and 151 more records of this type
+
+----------------------------------------------------------------------
+Type 0xC43EEECB (121 records)
+----------------------------------------------------------------------
+
+  SCT+0x022E18  guid=5a4ffcdf04075093  size=40
+    name: Init_Brain_PLY1
+    type: Brain_script
+    extra: {'f14': 31080, 'f18': '0x00A00000'}
+    f14=0x00007968  f18=0x00A00000  f1C=0x00000000
+
+  SCT+0x02C774  guid=033f397c426c425f  size=92
+    name: Setup2A_Alert_Enemy001_Brain
+    type: Brain_script
+    extra: {'f14': 53452, 'f18': '0x01700000'}
+    f14=0x0000D0CC  f18=0x01700000  f1C=0x00000000
+
+  SCT+0x02CC34  guid=033f397c4b64239b  size=92
+    name: Setup2A_Alert_Enemy002_Brain
+    type: Brain_script
+    extra: {'f14': 53452, 'f18': '0x01700000'}
+    f14=0x0000D0CC  f18=0x01700000  f1C=0x00000000
+
+  SCT+0x02D0F4  guid=033f397cbc8ac812  size=92
+    name: Setup2A_Alert_Enemy003_Brain
+    type: Brain_script
+    extra: {'f14': 53452, 'f18': '0x01700000'}
+    f14=0x0000D0CC  f18=0x01700000  f1C=0x00000000
+
+  SCT+0x02D4F8  guid=033f397cfd0df601  size=92
+    name: Setup2A_Alert_Enemy004_Brain
+    type: Brain_script
+    extra: {'f14': 53452, 'f18': '0x01700000'}
+    f14=0x0000D0CC  f18=0x01700000  f1C=0x00000000
+
+  SCT+0x02D9B8  guid=033f397cde4a34e0  size=92
+    name: Setup2A_Alert_Enemy005_Brain
+    type: Brain_script
+    extra: {'f14': 53452, 'f18': '0x01700000'}
+    f14=0x0000D0CC  f18=0x01700000  f1C=0x00000000
+
+  SCT+0x02DE78  guid=033f397cfffa939c  size=92
+    name: Setup2A_Alert_Enemy006_Brain
+    type: Brain_script
+    extra: {'f14': 53452, 'f18': '0x01700000'}
+    f14=0x0000D0CC  f18=0x01700000  f1C=0x00000000
+
+  SCT+0x02E27C  guid=033f397ca0913615  size=92
+    name: Setup2A_Alert_Enemy007_Brain
+    type: Brain_script
+    extra: {'f14': 53452, 'f18': '0x01700000'}
+    f14=0x0000D0CC  f18=0x01700000  f1C=0x00000000
+
+  SCT+0x02E680  guid=033f397c75d82942  size=92
+    name: Setup2A_Alert_Enemy008_Brain
+    type: Brain_script
+    extra: {'f14': 53452, 'f18': '0x01700000'}
+    f14=0x0000D0CC  f18=0x01700000  f1C=0x00000000
+
+  SCT+0x02EB40  guid=033f397c4ab92860  size=92
+    name: Setup2A_Alert_Enemy009_Brain
+    type: Brain_script
+    extra: {'f14': 53452, 'f18': '0x01700000'}
+    f14=0x0000D0CC  f18=0x01700000  f1C=0x00000000
+
+  ... and 111 more records of this type
+
+----------------------------------------------------------------------
+Type 0xF758F803 (119 records)
+----------------------------------------------------------------------
+
+  SCT+0x0287EC  guid=bea5c469a0c7ee52  size=64
+    name: Setup004_Enemy008
+    type: Enemy_instance
+    pos:  (232.246, 712.472, 3.264)
+    rot:  yaw=180.00 deg (3.1416 rad)
+    extra: {'f14': 48504, 'f18': '0x02620000'}
+    f14=0x0000BD78  f18=0x02620000  f1C=0x00000000
+
+  SCT+0x028884  guid=bea5c469ea505007  size=64
+    name: Setup004_Enemy006
+    type: Enemy_instance
+    pos:  (232.246, 715.430, 3.151)
+    rot:  yaw=180.00 deg (3.1416 rad)
+    extra: {'f14': 48504, 'f18': '0x02620000'}
+    f14=0x0000BD78  f18=0x02620000  f1C=0x00000000
+
+  SCT+0x02891C  guid=bea5c469eb3d2965  size=64
+    name: Setup004_Enemy007
+    type: Enemy_instance
+    pos:  (224.026, 838.153, 2.077)
+    rot:  yaw=-33.23 deg (-0.5800 rad)
+    extra: {'f14': 48504, 'f18': '0x02620000'}
+    f14=0x0000BD78  f18=0x02620000  f1C=0x00000000
+
+  SCT+0x0289B4  guid=bea5c469552b66fc  size=64
+    name: Setup004_Enemy009
+    type: Enemy_instance
+    pos:  (223.348, 837.176, 3.105)
+    rot:  yaw=-28.07 deg (-0.4900 rad)
+    extra: {'f14': 48504, 'f18': '0x02620000'}
+    f14=0x0000BD78  f18=0x02620000  f1C=0x00000000
+
+  SCT+0x028A4C  guid=bea5c4691e2b66fc  size=64
+    name: Setup004_Enemy010
+    type: Enemy_instance
+    pos:  (232.246, 714.948, 3.544)
+    rot:  yaw=-178.76 deg (-3.1200 rad)
+    extra: {'f14': 48504, 'f18': '0x02620000'}
+    f14=0x0000BD78  f18=0x02620000  f1C=0x00000000
+
+  SCT+0x028AE4  guid=bea5c469964099fa  size=64
+    name: Setup004_Enemy011
+    type: Enemy_instance
+    pos:  (224.338, 839.068, 2.224)
+    rot:  yaw=-36.10 deg (-0.6300 rad)
+    extra: {'f14': 48504, 'f18': '0x02620000'}
+    f14=0x0000BD78  f18=0x02620000  f1C=0x00000000
+
+  SCT+0x028B7C  guid=bea5c469856bfff6  size=64
+    name: Setup004_Enemy012
+    type: Enemy_instance
+    pos:  (232.246, 714.172, 2.967)
+    rot:  yaw=180.00 deg (3.1416 rad)
+    extra: {'f14': 48504, 'f18': '0x02620000'}
+    f14=0x0000BD78  f18=0x02620000  f1C=0x00000000
+
+  SCT+0x028C14  guid=2f412ec26d73f88a  size=64
+    name: Setup004_Enemy016
+    type: Enemy_instance
+    pos:  (232.133, 712.966, 3.290)
+    rot:  yaw=-177.04 deg (-3.0900 rad)
+    extra: {'f14': 49756, 'f18': '0x02620000'}
+    f14=0x0000C25C  f18=0x02620000  f1C=0x00000000
+
+  SCT+0x028CAC  guid=bea5c4691b6d64e1  size=64
+    name: Setup004_Enemy014
+    type: Enemy_instance
+    pos:  (231.568, 711.239, 2.541)
+    rot:  yaw=178.37 deg (3.1132 rad)
+    extra: {'f14': 48504, 'f18': '0x02620000'}
+    f14=0x0000BD78  f18=0x02620000  f1C=0x00000000
+
+  SCT+0x028D44  guid=bea5c46962c1cbef  size=64
+    name: Setup004_Enemy013
+    type: Enemy_instance
+    pos:  (224.522, 838.217, 2.840)
+    rot:  yaw=-32.09 deg (-0.5600 rad)
+    extra: {'f14': 48504, 'f18': '0x02620000'}
+    f14=0x0000BD78  f18=0x02620000  f1C=0x00000000
+
+  ... and 109 more records of this type
+
+----------------------------------------------------------------------
+Type 0xCA2F5944 (89 records)
+----------------------------------------------------------------------
+
+  SCT+0x01E880  guid=79a378991890c455  size=92
+    name: RocksExplodeCHRG02
+    type: World_prop
+    pos:  (27.798, -98.461, 9.172)
+    rot:  yaw=55.00 deg (0.9600 rad)
+    extra: {'f14': 28596, 'f18': '0x01700000'}
+    f14=0x00006FB4  f18=0x01700000  f1C=0x00000000
+
+  SCT+0x01E8DC  guid=79a3789902138a30  size=92
+    name: RocksExplode02
+    type: World_prop
+    pos:  (26.688, -98.190, 7.787)
+    rot:  yaw=-24.64 deg (-0.4300 rad)
+    extra: {'f14': 28596, 'f18': '0x01700000'}
+    f14=0x00006FB4  f18=0x01700000  f1C=0x00000000
+
+  SCT+0x01E938  guid=79a378991a181882  size=92
+    name: Torch046
+    type: World_prop
+    pos:  (71.555, -83.944, 10.330)
+    rot:  yaw=-89.77 deg (-1.5668 rad)
+    extra: {'f14': 28596, 'f18': '0x01700000'}
+    f14=0x00006FB4  f18=0x01700000  f1C=0x00000000
+
+  SCT+0x01E994  guid=79a37899584d0622  size=92
+    name: Torch044
+    type: World_prop
+    pos:  (71.555, -83.944, 10.330)
+    rot:  yaw=-89.77 deg (-1.5668 rad)
+    extra: {'f14': 28596, 'f18': '0x01700000'}
+    f14=0x00006FB4  f18=0x01700000  f1C=0x00000000
+
+  SCT+0x01E9F0  guid=79a3789942f86b00  size=92
+    name: Fog18
+    type: World_prop
+    pos:  (71.555, -83.944, 10.330)
+    rot:  yaw=-89.77 deg (-1.5668 rad)
+    extra: {'f14': 28596, 'f18': '0x01700000'}
+    f14=0x00006FB4  f18=0x01700000  f1C=0x00000000
+
+  SCT+0x01EA4C  guid=79a37899f8bd0004  size=92
+    name: Torch040
+    type: World_prop
+    pos:  (71.555, -83.944, 10.330)
+    rot:  yaw=-89.77 deg (-1.5668 rad)
+    extra: {'f14': 28596, 'f18': '0x01700000'}
+    f14=0x00006FB4  f18=0x01700000  f1C=0x00000000
+
+  SCT+0x01EAA8  guid=79a3789921474c05  size=92
+    name: Torch032
+    type: World_prop
+    pos:  (71.555, -83.944, 10.330)
+    rot:  yaw=-89.77 deg (-1.5668 rad)
+    extra: {'f14': 28596, 'f18': '0x01700000'}
+    f14=0x00006FB4  f18=0x01700000  f1C=0x00000000
+
+  SCT+0x01EB04  guid=79a37899585b4326  size=92
+    name: Torch026
+    type: World_prop
+    pos:  (71.555, -83.944, 10.330)
+    rot:  yaw=-89.77 deg (-1.5668 rad)
+    extra: {'f14': 28596, 'f18': '0x01700000'}
+    f14=0x00006FB4  f18=0x01700000  f1C=0x00000000
+
+  SCT+0x01EB60  guid=79a3789937328803  size=92
+    name: Torch0021
+    type: World_prop
+    pos:  (71.555, -83.944, 10.330)
+    rot:  yaw=-89.77 deg (-1.5668 rad)
+    extra: {'f14': 28596, 'f18': '0x01700000'}
+    f14=0x00006FB4  f18=0x01700000  f1C=0x00000000
+
+  SCT+0x01EBBC  guid=79a37899851f0106  size=92
+    name: Torch014
+    type: World_prop
+    pos:  (71.555, -83.944, 10.330)
+    rot:  yaw=-89.77 deg (-1.5668 rad)
+    extra: {'f14': 28596, 'f18': '0x01700000'}
+    f14=0x00006FB4  f18=0x01700000  f1C=0x00000000
+
+  ... and 79 more records of this type
+
+----------------------------------------------------------------------
+Type 0xAAF56F81 (38 records)
+----------------------------------------------------------------------
+
+  SCT+0x0130D0  guid=8dd32b801a3b9d1c  size=892
+    name: Camera002_Camp1_Spline
+    type: Camera_spline
+    extra: {'f14': 20884, 'f18': '0x0DF00000', 'spline_point_count': 6, 'spline_points': [{'x': -83.78893280029297, 'y': -430.08624267578125, 'z': 51.597023010253906}, {'x': -53.77267074584961, 'y': -460.4646301269531, 'z': 62.08234405517578}, {'x': -23.356468200683594, 'y': -475.8429870605469, 'z': 60.05714797973633}, {'x': -5.0642571449279785, 'y': -490.8638916015625, 'z': 73.64694213867188}, {'x': 0.0, 'y': 0.0, 'z': 0.0}, {'x': 0.0, 'y': 0.0, 'z': 0.0}]}
+    f14=0x00005194  f18=0x0DF00000  f1C=0x00000000
+
+  SCT+0x01344C  guid=f645006ce5d6e103  size=92
+    name: Camera002_Camp1
+    type: Camera_spline
+    pos:  (50.000, 5.000, 17.110)
+    extra: {'f14': 21020, 'f18': '0x01700000'}
+    f14=0x0000521C  f18=0x01700000  f1C=0x00000000
+
+  SCT+0x0136DC  guid=8dd32b80266469b2  size=892
+    name: Camera003_Camp1_SPLINE
+    type: Camera_spline
+    extra: {'f14': 20884, 'f18': '0x0DF00000', 'spline_point_count': 6, 'spline_points': [{'x': -18.156551361083984, 'y': -282.6519470214844, 'z': 53.9454460144043}, {'x': -47.03139877319336, 'y': -297.8559875488281, 'z': 54.43500518798828}, {'x': -68.92462158203125, 'y': -325.83221435546875, 'z': 55.92353439331055}, {'x': -78.95929718017578, 'y': -346.50421142578125, 'z': 55.92353439331055}, {'x': -96.13088989257812, 'y': -387.9300537109375, 'z': 55.92353439331055}, {'x': -90.92668914794922, 'y': -418.2839050292969, 'z': 55.92353439331055}]}
+    f14=0x00005194  f18=0x0DF00000  f1C=0x00000000
+
+  SCT+0x013A58  guid=f645006ca72ef59e  size=92
+    name: Camera003_Camp1
+    type: Camera_spline
+    extra: {'f14': 21020, 'f18': '0x01700000', 'spline_point_count': 3207259480, 'spline_points': [{'x': 0.3064430058002472, 'y': 8.407790785948902e-45, 'z': 0.0}, {'x': 0.0, 'y': 0.0, 'z': 0.0}]}
+    f14=0x0000521C  f18=0x01700000  f1C=0x00000000
+
+  SCT+0x013CA4  guid=f645006ca83e6917  size=92
+    name: Camera005_Camp2
+    type: Camera_spline
+    extra: {'f14': 21020, 'f18': '0x01700000', 'spline_point_count': 3208950321, 'spline_points': [{'x': 0.4364129900932312, 'y': 2.802596928649634e-45, 'z': 0.0}, {'x': 0.0, 'y': 0.0, 'z': 0.0}]}
+    f14=0x0000521C  f18=0x01700000  f1C=0x00000000
+
+  SCT+0x0145A4  guid=8dd32b80c8586230  size=892
+    name: Camera011_SPLINE
+    type: Camera_spline
+    extra: {'f14': 20884, 'f18': '0x0DF00000', 'spline_point_count': 3, 'spline_points': [{'x': 37.23341751098633, 'y': 229.59405517578125, 'z': -33.302574157714844}, {'x': 5.327104091644287, 'y': 220.63348388671875, 'z': -33.24904251098633}, {'x': -1.1387490034103394, 'y': 189.6846160888672, 'z': -27.398645401000977}]}
+    f14=0x00005194  f18=0x0DF00000  f1C=0x00000000
+
+  SCT+0x014F64  guid=8dd32b80f7464594  size=892
+    name: Camera006_Camp2_Alt_SPLINECameras1
+    type: Camera_spline
+    extra: {'f14': 20884, 'f18': '0x0DF00000', 'spline_point_count': 2, 'spline_points': [{'x': 99.80775451660156, 'y': -193.80015563964844, 'z': 16.172054290771484}, {'x': 86.2477798461914, 'y': -201.0384979248047, 'z': 17.779434204101562}]}
+    f14=0x00005194  f18=0x0DF00000  f1C=0x00000000
+
+  SCT+0x016524  guid=f645006cf7560d36  size=92
+    name: Camera017B_Camp7
+    type: Camera_spline
+    extra: {'f14': 21020, 'f18': '0x01700000', 'spline_point_count': 3212836864, 'spline_points': [{'x': 0.25, 'y': 7.006492321624085e-45, 'z': 0.0}, {'x': 0.0, 'y': 0.0, 'z': 0.0}]}
+    f14=0x0000521C  f18=0x01700000  f1C=0x00000000
+
+  SCT+0x0165C4  guid=f645006ceb24bc89  size=92
+    name: Camera017C_Camp7_OFFSET
+    type: Camera_spline
+    extra: {'f14': 21020, 'f18': '0x01700000', 'spline_point_count': 3210286727, 'spline_points': [{'x': -0.19499999284744263, 'y': 7.006492321624085e-45, 'z': 0.0}, {'x': 0.0, 'y': 0.0, 'z': 0.0}]}
+    f14=0x0000521C  f18=0x01700000  f1C=0x00000000
+
+  SCT+0x016810  guid=f645006c6f7aa098  size=92
+    name: Camera017B_Camp7_newoffset
+    type: Camera_spline
+    extra: {'f14': 21020, 'f18': '0x01700000', 'spline_point_count': 3210865541, 'spline_points': [{'x': -0.16500000655651093, 'y': 7.006492321624085e-45, 'z': 0.0}, {'x': 0.0, 'y': 0.0, 'z': 0.0}]}
+    f14=0x0000521C  f18=0x01700000  f1C=0x00000000
+
+  ... and 28 more records of this type
+
+----------------------------------------------------------------------
+Type 0xD16E669F (27 records)
+----------------------------------------------------------------------
+
+  SCT+0x012D78  guid=b0374602e58c5061  size=96
+    name: Camera016_Barrier
+    type: Camera_barrier
+    pos:  (-20.000, 478.000, -40.000)
+    rot:  yaw=45.00 deg (0.7854 rad)
+    extra: {'f14': 17708, 'f18': '0x01800000'}
+    f14=0x0000452C  f18=0x01800000  f1C=0x00000000
+
+  SCT+0x0154C0  guid=b037460220ed8cb4  size=96
+    name: Camera006_Camp2_Alt_SPLINE_Barrier
+    type: Camera_barrier
+    pos:  (93.740, -108.499, 3.187)
+    rot:  yaw=67.61 deg (1.1800 rad)
+    extra: {'f14': 17708, 'f18': '0x01800000'}
+    f14=0x0000452C  f18=0x01800000  f1C=0x00000000
+
+  SCT+0x015C2C  guid=b037460212a0ec79  size=96
+    name: Camera017T_Barrier
+    type: Camera_barrier
+    pos:  (-51.613, 662.864, -40.110)
+    rot:  yaw=-60.16 deg (-1.0500 rad)
+    extra: {'f14': 17708, 'f18': '0x01800000'}
+    f14=0x0000452C  f18=0x01800000  f1C=0x00000000
+
+  SCT+0x01686C  guid=b0374602bb5e5556  size=96
+    name: Camera011_BarrierA
+    type: Camera_barrier
+    pos:  (-9.376, 150.127, -22.263)
+    rot:  yaw=-50.42 deg (-0.8800 rad)
+    extra: {'f14': 17708, 'f18': '0x01800000'}
+    f14=0x0000452C  f18=0x01800000  f1C=0x00000000
+
+  SCT+0x017270  guid=b037460244f45983  size=96
+    name: Camera020_Barrier
+    type: Camera_barrier
+    pos:  (188.000, 770.000, -10.000)
+    rot:  yaw=-90.00 deg (-1.5708 rad)
+    extra: {'f14': 17708, 'f18': '0x01800000'}
+    f14=0x0000452C  f18=0x01800000  f1C=0x00000000
+
+  SCT+0x0187BC  guid=b03746027e1fc71c  size=96
+    name: Camera011_Barrier
+    type: Camera_barrier
+    pos:  (48.000, 123.000, -25.000)
+    rot:  yaw=-5.00 deg (-0.0873 rad)
+    extra: {'f14': 17708, 'f18': '0x01800000'}
+    f14=0x0000452C  f18=0x01800000  f1C=0x00000000
+
+  SCT+0x01B1A8  guid=b037460216462d94  size=96
+    name: Camera006_Barrier
+    type: Camera_barrier
+    pos:  (-17.268, -256.307, 42.842)
+    rot:  yaw=94.54 deg (1.6500 rad)
+    extra: {'f14': 17708, 'f18': '0x01800000'}
+    f14=0x0000452C  f18=0x01800000  f1C=0x00000000
+
+  SCT+0x01C120  guid=b03746024ce34bbe  size=96
+    name: Camera017BT_Barrier
+    type: Camera_barrier
+    pos:  (-67.686, 679.819, -26.408)
+    rot:  yaw=-2.86 deg (-0.0500 rad)
+    extra: {'f14': 17708, 'f18': '0x01800000'}
+    f14=0x0000452C  f18=0x01800000  f1C=0x00000000
+
+  SCT+0x01D53C  guid=b037460219a3aa22  size=96
+    name: Camera009_Barrier
+    type: Camera_barrier
+    pos:  (-90.108, 22.273, 0.545)
+    rot:  yaw=91.10 deg (1.5900 rad)
+    extra: {'f14': 17708, 'f18': '0x01800000'}
+    f14=0x0000452C  f18=0x01800000  f1C=0x00000000
+
+  SCT+0x0246A4  guid=b0374602a810d112  size=96
+    name: barrierObjLevel
+    type: Camera_barrier
+    pos:  (34.098, -101.730, 3.687)
+    rot:  yaw=-115.16 deg (-2.0100 rad)
+    extra: {'f14': 17708, 'f18': '0x01800000'}
+    f14=0x0000452C  f18=0x01800000  f1C=0x00000000
+
+  ... and 17 more records of this type
+
+----------------------------------------------------------------------
+Type 0x3DD6C761 (14 records)
+----------------------------------------------------------------------
+
+  SCT+0x0244A4  guid=b935846264c5826b  size=512
+    name: SAVE_GAME
+    type: Item_prop
+    extra: {'f14': 41316, 'f18': '0x08000000'}
+    f14=0x0000A164  f18=0x08000000  f1C=0x00000000
+
+  SCT+0x027BEC  guid=0d428e198f1da51e  size=208
+    name: Spear002_Prop_Barrel
+    type: Item_prop
+    pos:  (-12.392, 656.600, -26.057)
+    extra: {'f14': 43256, 'f18': '0x03400000'}
+    f14=0x0000A8F8  f18=0x03400000  f1C=0x00000000
+
+  SCT+0x027CBC  guid=a234e7d40633a943  size=148
+    name: Spear002_Prop_BambooSpear
+    type: Item_prop
+    pos:  (-12.392, 656.600, -26.057)
+    extra: {'f14': 45576, 'f18': '0x02500000'}
+    f14=0x0000B208  f18=0x02500000  f1C=0x00000000
+
+  SCT+0x028098  guid=2f1813271a0a9697  size=244
+    name: S5_TreasureChest002
+    type: Item_prop
+    pos:  (193.157, 748.494, -6.272)
+    extra: {'f14': 46692, 'f18': '0x03D00000'}
+    f14=0x0000B664  f18=0x03D00000  f1C=0x00000000
+
+  SCT+0x02818C  guid=2f181327896cc027  size=244
+    name: S5_TreasureChest001
+    type: Item_prop
+    pos:  (237.815, 754.428, -6.739)
+    extra: {'f14': 46692, 'f18': '0x03D00000'}
+    f14=0x0000B664  f18=0x03D00000  f1C=0x00000000
+
+  SCT+0x028280  guid=2f181327a2250c23  size=244
+    name: S4_TreasureChest002
+    type: Item_prop
+    pos:  (27.436, 639.015, -25.958)
+    extra: {'f14': 46692, 'f18': '0x03D00000'}
+    f14=0x0000B664  f18=0x03D00000  f1C=0x00000000
+
+  SCT+0x028418  guid=2f18132741b06d7b  size=244
+    name: S4_TreasureChest001
+    type: Item_prop
+    pos:  (-45.574, 628.702, -30.122)
+    extra: {'f14': 46692, 'f18': '0x03D00000'}
+    f14=0x0000B664  f18=0x03D00000  f1C=0x00000000
+
+  SCT+0x02850C  guid=2f181327b94ad153  size=244
+    name: S3_TreasureChest001
+    type: Item_prop
+    pos:  (22.071, 236.197, -33.572)
+    extra: {'f14': 46692, 'f18': '0x03D00000'}
+    f14=0x0000B664  f18=0x03D00000  f1C=0x00000000
+
+  SCT+0x036BEC  guid=0d428e19fa538320  size=208
+    name: Gate003_E_Prop
+    type: Item_prop
+    extra: {'f14': 43256, 'f18': '0x03400000'}
+    f14=0x0000A8F8  f18=0x03400000  f1C=0x00000000
+
+  SCT+0x043DBC  guid=2f181327196c7c2a  size=244
+    name: S1_TreasureChest001
+    type: Item_prop
+    pos:  (-91.677, -368.180, 43.696)
+    extra: {'f14': 46692, 'f18': '0x03D00000'}
+    f14=0x0000B664  f18=0x03D00000  f1C=0x00000000
+
+  ... and 4 more records of this type
+
+----------------------------------------------------------------------
+Type 0xF66E6009 (7 records)
+----------------------------------------------------------------------
+
+  SCT+0x024230  guid=48b041cb810b661c  size=628
+    name: Setup2_WMT_Target
+    type: Magic_target
+    pos:  (32.933, -100.191, 8.793)
+    extra: {'f14': 40080, 'f18': '0x09D00000'}
+    f14=0x00009C90  f18=0x09D00000  f1C=0x00000000
+
+  SCT+0x027D50  guid=48b041cb89fbdf91  size=628
+    name: Spear002_MagicTarget
+    type: Magic_target
+    pos:  (-12.392, 656.600, -26.057)
+    extra: {'f14': 40080, 'f18': '0x09D00000'}
+    f14=0x00009C90  f18=0x09D00000  f1C=0x00000000
+
+  SCT+0x031854  guid=48b041cbbc42440d  size=628
+    name: MagicTargetA01_PlayerTarget
+    type: Magic_target
+    pos:  (59.000, 267.000, -15.000)
+    extra: {'f14': 40080, 'f18': '0x09D00000'}
+    f14=0x00009C90  f18=0x09D00000  f1C=0x00000000
+
+  SCT+0x0432A4  guid=48b041cbca5dee32  size=628
+    name: MagicTargetA02_PlayerTarget
+    type: Magic_target
+    pos:  (67.000, 252.000, -15.000)
+    extra: {'f14': 40080, 'f18': '0x09D00000'}
+    f14=0x00009C90  f18=0x09D00000  f1C=0x00000000
+
+  SCT+0x0435A8  guid=48b041cb00485f52  size=628
+    name: MagicTargetA03_PlayerTarget
+    type: Magic_target
+    pos:  (37.000, 266.000, -11.000)
+    extra: {'f14': 40080, 'f18': '0x09D00000'}
+    f14=0x00009C90  f18=0x09D00000  f1C=0x00000000
+
+  SCT+0x05EB5C  guid=48b041cb2aed687b  size=628
+    name: Spear001_MagicTarget
+    type: Magic_target
+    pos:  (-14.106, 691.641, -26.057)
+    extra: {'f14': 40080, 'f18': '0x09D00000'}
+    f14=0x00009C90  f18=0x09D00000  f1C=0x00000000
+
+  SCT+0x061750  guid=48b041cbc92c40ae  size=628
+    name: Drop_Boulder003_Target
+    type: Magic_target
+    pos:  (102.769, 723.704, -10.126)
+    extra: {'f14': 40080, 'f18': '0x09D00000'}
+    f14=0x00009C90  f18=0x09D00000  f1C=0x00000000
+
+----------------------------------------------------------------------
+Type 0xC8AF46C9 (5 records)
+----------------------------------------------------------------------
+
+  SCT+0x012918  guid=d27aecdbd8d3018f  size=224
+    name: worldPropObjPROP_RockBreak02
+    type: WorldPropObj_model
+    pos:  (98.588, 719.859, 51.801)
+    extra: {'f14': 15684, 'f18': '0x03800000'}
+    f14=0x00003D44  f18=0x03800000  f1C=0x0006C0E8
+
+  SCT+0x0129F8  guid=d27aecdbce251a5e  size=224
+    name: worldPropObjPROP_RockBreak1
+    type: WorldPropObj_model
+    pos:  (21.836, -101.785, 42.186)
+    extra: {'f14': 15684, 'f18': '0x03800000'}
+    f14=0x00003D44  f18=0x03800000  f1C=0x0006C128
+
+  SCT+0x012AD8  guid=d27aecdb5ee0a47a  size=224
+    name: worldPropObjPROP_StalagtiteA02
+    type: WorldPropObj_model
+    pos:  (71.477, 254.842, -5.896)
+    extra: {'f14': 15684, 'f18': '0x03800000'}
+    f14=0x00003D44  f18=0x03800000  f1C=0x0006C168
+
+  SCT+0x012BB8  guid=d27aecdbe5b92fe3  size=224
+    name: worldPropObjPROP_StalagtiteA01
+    type: WorldPropObj_model
+    pos:  (59.532, 272.630, -4.085)
+    extra: {'f14': 15684, 'f18': '0x03800000'}
+    f14=0x00003D44  f18=0x03800000  f1C=0x0006C1A8
+
+  SCT+0x012C98  guid=d27aecdb4f2d8fa9  size=224
+    name: worldPropObjPROP_StalagtiteA03
+    type: WorldPropObj_model
+    pos:  (38.464, 271.128, 0.000)
+    extra: {'f14': 15684, 'f18': '0x03800000'}
+    f14=0x00003D44  f18=0x03800000  f1C=0x0006C1E8
+
+----------------------------------------------------------------------
+Type 0x44C5252D (4 records)
+----------------------------------------------------------------------
+
+  SCT+0x03A468  guid=50fc533ff6e49c45  size=456
+    name: IGC_INTRO
+    type: IGC_cutscene
+    extra: {'f14': 60500, 'f18': '0x07200000'}
+    f14=0x0000EC54  f18=0x07200000  f1C=0x00000000
+
+  SCT+0x03A7B8  guid=50fc533fee9f6172  size=456
+    name: IGC_BE2_C20
+    type: IGC_cutscene
+    extra: {'f14': 60500, 'f18': '0x07200000'}
+    f14=0x0000EC54  f18=0x07200000  f1C=0x00000000
+
+  SCT+0x03A980  guid=50fc533fc8f9a044  size=456
+    name: IGC_BE2_C10
+    type: IGC_cutscene
+    extra: {'f14': 60500, 'f18': '0x07200000'}
+    f14=0x0000EC54  f18=0x07200000  f1C=0x00000000
+
+  SCT+0x0440A4  guid=50fc533f38ece2cd  size=456
+    name: IGC_BE2_C30
+    type: IGC_cutscene
+    extra: {'f14': 60500, 'f18': '0x07200000'}
+    f14=0x0000EC54  f18=0x07200000  f1C=0x00000000
+
+----------------------------------------------------------------------
+Type 0x383844BE (1 records)
+----------------------------------------------------------------------
+
+  SCT+0x015680  guid=0b783d58c557422a  size=76
+    name: Camera009_DoorBarrier
+    type: Door_barrier
+    pos:  (-114.388, 39.733, 0.331)
+    extra: {'f14': 23340, 'f18': '0x01300000'}
+    f14=0x00005B2C  f18=0x01300000  f1C=0x00000000
+
+----------------------------------------------------------------------
+Type 0x10888BAA (1 records)
+----------------------------------------------------------------------
+
+  SCT+0x03AF70  guid=13a11153ea740c4b  size=80
+    name: Init_PLY1
+    type: Init_player1
+    pos:  (24.556, -562.081, 65.612)
+    extra: {'f14': 62472, 'f18': '0x03400000'}
+    f14=0x0000F408  f18=0x03400000  f1C=0x00000000
+
+----------------------------------------------------------------------
+Type 0x4F8F7195 (1 records)
+----------------------------------------------------------------------
+
+  SCT+0x03B040  guid=d2bc1b1711186ad2  size=72
+    name: Init_PLY2
+    type: Init_player2
+    pos:  (31.556, -562.081, 65.912)
+    extra: {'f14': 67440, 'f18': '0x03600000'}
+    f14=0x00010770  f18=0x03600000  f1C=0x00000000
+

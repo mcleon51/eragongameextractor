@@ -1,0 +1,5527 @@
+{
+  "wad": {
+    "version": 1,
+    "total_size": 23311072,
+    "num_files": 631,
+    "header_size": 44,
+    "dir_start": 44
+  },
+  "resource_types": {
+    "AMP_AUDIO": 1,
+    "NM40_NAVMESH": 7,
+    "ANIZ_ANIM": 7,
+    "PCIM_IMAGE": 31,
+    "COMMENT": 1,
+    "AUDIO_A1": 3,
+    "AUDIO_AC": 42,
+    "TBLB_TABLE": 9,
+    "SCT_SCRIPT": 1,
+    "ARPC_SCRIPT": 1,
+    "NAVM_DATA": 1,
+    "OBSS_SCRIPT": 1,
+    "DBDB_DATABASE": 22,
+    "PCPB_MESH": 33,
+    "BRXB_CINEMATIC": 3,
+    "BSH_SHADER": 4,
+    "ADAT_ANIM": 460,
+    "UNKNOWN_BYTES=00000100": 1,
+    "PLAY_PLAYLIST": 2,
+    "UNKNOWN_BYTES=45504300": 1
+  },
+  "sct": {
+    "version": 13,
+    "header_size": 52,
+    "section_offsets": [
+      4868,
+      452736,
+      443240,
+      75580,
+      441576,
+      367016
+    ]
+  },
+  "obj": {
+    "total": 2373,
+    "by_type": {
+      "0xDEADBEEF": 464,
+      "0xC8AF46C9": 5,
+      "0xD16E669F": 27,
+      "0x04713453": 487,
+      "0xAAF56F81": 38,
+      "0x383844BE": 1,
+      "0x93CA7B3E": 161,
+      "0xCA2F5944": 89,
+      "0xC43EEECB": 121,
+      "0xF66E6009": 7,
+      "0x3DD6C761": 14,
+      "0xF758F803": 119,
+      "0x1893D114": 271,
+      "0xA57CCC31": 563,
+      "0x44C5252D": 4,
+      "0x10888BAA": 1,
+      "0x4F8F7195": 1
+    },
+    "named": 2373,
+    "records": [
+      {
+        "sct_offset": 75588,
+        "guid": "748e5724958e6c42",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 36,
+        "name": "MessageDlgInstance",
+        "position": null,
+        "rotation": null,
+        "f14": "0x000014D4",
+        "f18": "0x00900000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 5332,
+          "f18": "0x00900000"
+        }
+      },
+      {
+        "sct_offset": 75624,
+        "guid": "d1a385a8da58235b",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 36,
+        "name": "BasicDlgInstance",
+        "position": null,
+        "rotation": null,
+        "f14": "0x000016E0",
+        "f18": "0x00900000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 5856,
+          "f18": "0x00900000"
+        }
+      },
+      {
+        "sct_offset": 75660,
+        "guid": "9ad80eb5ebd5b54c",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 36,
+        "name": "SkillDlgInstance",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00001818",
+        "f18": "0x00900000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 6168,
+          "f18": "0x00900000"
+        }
+      },
+      {
+        "sct_offset": 75696,
+        "guid": "df0e981b5818ad48",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 36,
+        "name": "DeathDlgInstance",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00001A98",
+        "f18": "0x00900000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 6808,
+          "f18": "0x00900000"
+        }
+      },
+      {
+        "sct_offset": 75732,
+        "guid": "25916801ce987bea",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 36,
+        "name": "PauseDlgInstance",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00001E48",
+        "f18": "0x00900000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 7752,
+          "f18": "0x00900000"
+        }
+      },
+      {
+        "sct_offset": 75768,
+        "guid": "54928c2f17d2790f",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 36,
+        "name": "GameOptionsDlgInstance",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00001FC4",
+        "f18": "0x00900000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 8132,
+          "f18": "0x00900000"
+        }
+      },
+      {
+        "sct_offset": 75804,
+        "guid": "41ea1dbdcab25929",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 36,
+        "name": "InGameControllerDlgPS2Instance",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00002154",
+        "f18": "0x00900000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 8532,
+          "f18": "0x00900000"
+        }
+      },
+      {
+        "sct_offset": 75840,
+        "guid": "0a1eaf82db26a22e",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 36,
+        "name": "InGameControllerDlgXBoxInstance",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00002334",
+        "f18": "0x00900000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 9012,
+          "f18": "0x00900000"
+        }
+      },
+      {
+        "sct_offset": 75876,
+        "guid": "e9d029a5b29e58ff",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 36,
+        "name": "ControllerDlgPCInstance",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000297C",
+        "f18": "0x00900000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 10620,
+          "f18": "0x00900000"
+        }
+      },
+      {
+        "sct_offset": 75912,
+        "guid": "f2bb3b030304ea63",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 36,
+        "name": "InGameSelectCardDlgInstance",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00002D64",
+        "f18": "0x00900000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 11620,
+          "f18": "0x00900000"
+        }
+      },
+      {
+        "sct_offset": 75948,
+        "guid": "2efecddf1f9020ec",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 36,
+        "name": "InGameSelectGameDlgInstance",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00003028",
+        "f18": "0x00900000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 12328,
+          "f18": "0x00900000"
+        }
+      },
+      {
+        "sct_offset": 75984,
+        "guid": "e6125b67973abfef",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 36,
+        "name": "PCConfigControllerDlgInstance",
+        "position": null,
+        "rotation": null,
+        "f14": "0x000036B0",
+        "f18": "0x00900000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 14000,
+          "f18": "0x00900000"
+        }
+      },
+      {
+        "sct_offset": 76020,
+        "guid": "839a1d101c891664",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 36,
+        "name": "InGameDifficultyDlgInstance",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00003C40",
+        "f18": "0x00900000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 15424,
+          "f18": "0x00900000"
+        }
+      },
+      {
+        "sct_offset": 76056,
+        "guid": "d27aecdbd8d3018f",
+        "typeclass": "0xC8AF46C9",
+        "semantics": "WorldPropObj_model",
+        "size": 224,
+        "name": "worldPropObjPROP_RockBreak02",
+        "position": {
+          "x": 98.58806610107422,
+          "y": 719.8594970703125,
+          "z": 51.80077362060547
+        },
+        "rotation": null,
+        "f14": "0x00003D44",
+        "f18": "0x03800000",
+        "f1C": "0x0006C0E8",
+        "extra": {
+          "f14": 15684,
+          "f18": "0x03800000"
+        }
+      },
+      {
+        "sct_offset": 76280,
+        "guid": "d27aecdbce251a5e",
+        "typeclass": "0xC8AF46C9",
+        "semantics": "WorldPropObj_model",
+        "size": 224,
+        "name": "worldPropObjPROP_RockBreak1",
+        "position": {
+          "x": 21.835601806640625,
+          "y": -101.7850570678711,
+          "z": 42.18608093261719
+        },
+        "rotation": null,
+        "f14": "0x00003D44",
+        "f18": "0x03800000",
+        "f1C": "0x0006C128",
+        "extra": {
+          "f14": 15684,
+          "f18": "0x03800000"
+        }
+      },
+      {
+        "sct_offset": 76504,
+        "guid": "d27aecdb5ee0a47a",
+        "typeclass": "0xC8AF46C9",
+        "semantics": "WorldPropObj_model",
+        "size": 224,
+        "name": "worldPropObjPROP_StalagtiteA02",
+        "position": {
+          "x": 71.4769515991211,
+          "y": 254.84202575683594,
+          "z": -5.896472930908203
+        },
+        "rotation": null,
+        "f14": "0x00003D44",
+        "f18": "0x03800000",
+        "f1C": "0x0006C168",
+        "extra": {
+          "f14": 15684,
+          "f18": "0x03800000"
+        }
+      },
+      {
+        "sct_offset": 76728,
+        "guid": "d27aecdbe5b92fe3",
+        "typeclass": "0xC8AF46C9",
+        "semantics": "WorldPropObj_model",
+        "size": 224,
+        "name": "worldPropObjPROP_StalagtiteA01",
+        "position": {
+          "x": 59.53192138671875,
+          "y": 272.6299743652344,
+          "z": -4.085460186004639
+        },
+        "rotation": null,
+        "f14": "0x00003D44",
+        "f18": "0x03800000",
+        "f1C": "0x0006C1A8",
+        "extra": {
+          "f14": 15684,
+          "f18": "0x03800000"
+        }
+      },
+      {
+        "sct_offset": 76952,
+        "guid": "d27aecdb4f2d8fa9",
+        "typeclass": "0xC8AF46C9",
+        "semantics": "WorldPropObj_model",
+        "size": 224,
+        "name": "worldPropObjPROP_StalagtiteA03",
+        "position": {
+          "x": 38.463890075683594,
+          "y": 271.1278076171875,
+          "z": 0.0
+        },
+        "rotation": null,
+        "f14": "0x00003D44",
+        "f18": "0x03800000",
+        "f1C": "0x0006C1E8",
+        "extra": {
+          "f14": 15684,
+          "f18": "0x03800000"
+        }
+      },
+      {
+        "sct_offset": 77176,
+        "guid": "b0374602e58c5061",
+        "typeclass": "0xD16E669F",
+        "semantics": "Camera_barrier",
+        "size": 96,
+        "name": "Camera016_Barrier",
+        "position": {
+          "x": -20.0,
+          "y": 478.0,
+          "z": -40.0
+        },
+        "rotation": {
+          "yaw_rad": 0.785398006439209,
+          "yaw_deg": 44.999991058375315
+        },
+        "f14": "0x0000452C",
+        "f18": "0x01800000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 17708,
+          "f18": "0x01800000"
+        }
+      },
+      {
+        "sct_offset": 77272,
+        "guid": "d9e898038dc8ae4d",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera002_Transition002_Camp1",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 77340,
+        "guid": "d9e89803a13c22cf",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera002_Transition_Camp1",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 77408,
+        "guid": "06b44cd60d1f9932",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 428,
+        "name": "REVIEWED_Camera002_HumanTrigPlane_Camp1",
+        "position": {
+          "x": -45.132198333740234,
+          "y": -542.2804565429688,
+          "z": 100.0
+        },
+        "rotation": null,
+        "f14": "0x000047B0",
+        "f18": "0x06B00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "corner2": {
+            "x": -45.132198333740234,
+            "y": -542.2804565429688,
+            "z": 60.0
+          },
+          "f14": 18352,
+          "f18": "0x06B00000"
+        }
+      },
+      {
+        "sct_offset": 77836,
+        "guid": "463a8c152922d8ba",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 196,
+        "name": "Camera002_Expander08_Camp1",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00005084",
+        "f18": "0x03100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 20612,
+          "f18": "0x03100000"
+        }
+      },
+      {
+        "sct_offset": 78032,
+        "guid": "8dd32b801a3b9d1c",
+        "typeclass": "0xAAF56F81",
+        "semantics": "Camera_spline",
+        "size": 892,
+        "name": "Camera002_Camp1_Spline",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00005194",
+        "f18": "0x0DF00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 20884,
+          "f18": "0x0DF00000",
+          "spline_point_count": 6,
+          "spline_points": [
+            {
+              "x": -83.78893280029297,
+              "y": -430.08624267578125,
+              "z": 51.597023010253906
+            },
+            {
+              "x": -53.77267074584961,
+              "y": -460.4646301269531,
+              "z": 62.08234405517578
+            },
+            {
+              "x": -23.356468200683594,
+              "y": -475.8429870605469,
+              "z": 60.05714797973633
+            },
+            {
+              "x": -5.0642571449279785,
+              "y": -490.8638916015625,
+              "z": 73.64694213867188
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          ]
+        }
+      },
+      {
+        "sct_offset": 78924,
+        "guid": "f645006ce5d6e103",
+        "typeclass": "0xAAF56F81",
+        "semantics": "Camera_spline",
+        "size": 92,
+        "name": "Camera002_Camp1",
+        "position": {
+          "x": 50.0,
+          "y": 5.0,
+          "z": 17.110361099243164
+        },
+        "rotation": null,
+        "f14": "0x0000521C",
+        "f18": "0x01700000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21020,
+          "f18": "0x01700000"
+        }
+      },
+      {
+        "sct_offset": 79016,
+        "guid": "d9e898031487bd6b",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera003_Transition_Camp2",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 79084,
+        "guid": "d9e898031f510ba7",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera003_Transition_Camp1",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 79152,
+        "guid": "06b44cd6451a88c5",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 428,
+        "name": "REVIEWED_Camera003_HumanTrigPlane_Camp1",
+        "position": {
+          "x": -130.64202880859375,
+          "y": -439.4444885253906,
+          "z": 80.0
+        },
+        "rotation": null,
+        "f14": "0x000047B0",
+        "f18": "0x06B00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "corner2": {
+            "x": -130.64202880859375,
+            "y": -439.4444885253906,
+            "z": 40.0
+          },
+          "f14": 18352,
+          "f18": "0x06B00000"
+        }
+      },
+      {
+        "sct_offset": 79580,
+        "guid": "8dd32b80266469b2",
+        "typeclass": "0xAAF56F81",
+        "semantics": "Camera_spline",
+        "size": 892,
+        "name": "Camera003_Camp1_SPLINE",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00005194",
+        "f18": "0x0DF00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 20884,
+          "f18": "0x0DF00000",
+          "spline_point_count": 6,
+          "spline_points": [
+            {
+              "x": -18.156551361083984,
+              "y": -282.6519470214844,
+              "z": 53.9454460144043
+            },
+            {
+              "x": -47.03139877319336,
+              "y": -297.8559875488281,
+              "z": 54.43500518798828
+            },
+            {
+              "x": -68.92462158203125,
+              "y": -325.83221435546875,
+              "z": 55.92353439331055
+            },
+            {
+              "x": -78.95929718017578,
+              "y": -346.50421142578125,
+              "z": 55.92353439331055
+            },
+            {
+              "x": -96.13088989257812,
+              "y": -387.9300537109375,
+              "z": 55.92353439331055
+            },
+            {
+              "x": -90.92668914794922,
+              "y": -418.2839050292969,
+              "z": 55.92353439331055
+            }
+          ]
+        }
+      },
+      {
+        "sct_offset": 80472,
+        "guid": "f645006ca72ef59e",
+        "typeclass": "0xAAF56F81",
+        "semantics": "Camera_spline",
+        "size": 92,
+        "name": "Camera003_Camp1",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000521C",
+        "f18": "0x01700000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21020,
+          "f18": "0x01700000",
+          "spline_point_count": 3207259480,
+          "spline_points": [
+            {
+              "x": 0.3064430058002472,
+              "y": 8.407790785948902e-45,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          ]
+        }
+      },
+      {
+        "sct_offset": 80564,
+        "guid": "d9e8980338e4c495",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera005_Transition_Camp2",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 80632,
+        "guid": "06b44cd60e3739ab",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 428,
+        "name": "REVIEWED_Camera005_HumanTrigPlane_Camp2",
+        "position": {
+          "x": -74.5500717163086,
+          "y": -229.9310760498047,
+          "z": 83.0
+        },
+        "rotation": null,
+        "f14": "0x000047B0",
+        "f18": "0x06B00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "corner2": {
+            "x": -74.5500717163086,
+            "y": -229.9310760498047,
+            "z": 43.0
+          },
+          "f14": 18352,
+          "f18": "0x06B00000"
+        }
+      },
+      {
+        "sct_offset": 81060,
+        "guid": "f645006ca83e6917",
+        "typeclass": "0xAAF56F81",
+        "semantics": "Camera_spline",
+        "size": 92,
+        "name": "Camera005_Camp2",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000521C",
+        "f18": "0x01700000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21020,
+          "f18": "0x01700000",
+          "spline_point_count": 3208950321,
+          "spline_points": [
+            {
+              "x": 0.4364129900932312,
+              "y": 2.802596928649634e-45,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          ]
+        }
+      },
+      {
+        "sct_offset": 81152,
+        "guid": "0dc1ddcc6146ba9a",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera001_CameraDumP014",
+        "position": {
+          "x": -9.0,
+          "y": -285.0,
+          "z": 43.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 81200,
+        "guid": "0dc1ddccc3195dcd",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera001_CameraDum014",
+        "position": {
+          "x": -31.0,
+          "y": -298.0,
+          "z": 53.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 81248,
+        "guid": "0dc1ddcc78430870",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera001_CameraDumP013",
+        "position": {
+          "x": -42.0,
+          "y": -301.0,
+          "z": 43.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 81296,
+        "guid": "0dc1ddccca1c04b8",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera001_CameraDum013",
+        "position": {
+          "x": -64.0,
+          "y": -314.0,
+          "z": 51.17879104614258
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 81344,
+        "guid": "0dc1ddcc0342af5a",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera001_CameraDumP012",
+        "position": {
+          "x": -50.0,
+          "y": -328.0,
+          "z": 43.370418548583984
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 81392,
+        "guid": "0dc1ddcc4d9e572d",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera001_CameraDum012",
+        "position": {
+          "x": -64.0,
+          "y": -350.0,
+          "z": 53.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 81440,
+        "guid": "0dc1ddcceb8205a0",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera001_CameraDumP003",
+        "position": {
+          "x": 22.0,
+          "y": -528.0,
+          "z": 65.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 81488,
+        "guid": "0dc1ddcc77be02d0",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera001_CameraDum003",
+        "position": {
+          "x": 38.0,
+          "y": -546.0,
+          "z": 74.36138153076172
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 81536,
+        "guid": "0dc1ddcc48c102d0",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera001_CameraDumP011",
+        "position": {
+          "x": -80.0,
+          "y": -351.0,
+          "z": 44.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 81584,
+        "guid": "0dc1ddcc0e5f01e8",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera001_CameraDum011",
+        "position": {
+          "x": -93.0,
+          "y": -373.0,
+          "z": 54.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 81632,
+        "guid": "0dc1ddccea80ac8a",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera001_CameraDumP010",
+        "position": {
+          "x": -90.0,
+          "y": -376.0,
+          "z": 44.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 81680,
+        "guid": "0dc1ddcc6e3f5645",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera001_CameraDum010",
+        "position": {
+          "x": -103.0,
+          "y": -398.0,
+          "z": 53.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 81728,
+        "guid": "0dc1ddcc2181ac8a",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera001_CameraDumP009",
+        "position": {
+          "x": -83.0,
+          "y": -407.0,
+          "z": 43.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 81776,
+        "guid": "0dc1ddcca53f5645",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera001_CameraDum009",
+        "position": {
+          "x": -84.0,
+          "y": -432.0,
+          "z": 53.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 81824,
+        "guid": "0dc1ddcc2fa7f94a",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera001_CameraDumP007",
+        "position": {
+          "x": -78.0,
+          "y": -436.0,
+          "z": 45.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 81872,
+        "guid": "0dc1ddcc5ba77ca5",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera001_CameraDum007",
+        "position": {
+          "x": -68.0,
+          "y": -460.0,
+          "z": 55.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 81920,
+        "guid": "0dc1ddcc2ee9ee11",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera001_CameraDumP006",
+        "position": {
+          "x": -58.0,
+          "y": -453.0,
+          "z": 50.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 81968,
+        "guid": "0dc1ddccd9b9b4fa",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera001_CameraDum005",
+        "position": {
+          "x": -11.0,
+          "y": -497.0,
+          "z": 71.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 82016,
+        "guid": "0dc1ddcc2d8a69f5",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera001_CameraDumP005",
+        "position": {
+          "x": -29.09000015258789,
+          "y": -478.0,
+          "z": 61.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 82064,
+        "guid": "0dc1ddcc5a5ef788",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera001_CameraDum006",
+        "position": {
+          "x": -40.0,
+          "y": -471.0,
+          "z": 60.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 82112,
+        "guid": "0dc1ddccacda2667",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera001_CameraDumP004",
+        "position": {
+          "x": 4.0,
+          "y": -499.0,
+          "z": 65.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 82160,
+        "guid": "0dc1ddcc98679333",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera001_CameraDum004",
+        "position": {
+          "x": 22.0,
+          "y": -518.0,
+          "z": 72.10075378417969
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 82208,
+        "guid": "0dc1ddcc0ad7743c",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera001_CameraDumP002",
+        "position": {
+          "x": 35.0,
+          "y": -547.0,
+          "z": 66.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 82256,
+        "guid": "0dc1ddcce6693a1e",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera001_CameraDum002",
+        "position": {
+          "x": 50.0,
+          "y": -564.0,
+          "z": 79.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 82304,
+        "guid": "0dc1ddcc1981ac8a",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera001_CameraDumP001",
+        "position": {
+          "x": 24.0,
+          "y": -564.0,
+          "z": 65.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 82352,
+        "guid": "0dc1ddcc9d3f5645",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera001_CameraDum001",
+        "position": {
+          "x": 39.0,
+          "y": -581.0,
+          "z": 79.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 82400,
+        "guid": "c3683be73dfa13fb",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 76,
+        "name": "playerrestartpositionObjCameras1",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00005310",
+        "f18": "0x01300000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21264,
+          "f18": "0x01300000"
+        }
+      },
+      {
+        "sct_offset": 82476,
+        "guid": "c3683be704fe5bfe",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 76,
+        "name": "playerrestartpositionObjCameras",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00005310",
+        "f18": "0x01300000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21264,
+          "f18": "0x01300000"
+        }
+      },
+      {
+        "sct_offset": 82552,
+        "guid": "da9e74146725a16a",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 744,
+        "name": "missionstarttemplateObjCameras",
+        "position": null,
+        "rotation": null,
+        "f14": "0x000053E8",
+        "f18": "0x0BA00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "corner2": {
+            "x": 20.0,
+            "y": 2.3312001252507657e-40,
+            "z": 3.0
+          },
+          "f14": 21480,
+          "f18": "0x0BA00000"
+        }
+      },
+      {
+        "sct_offset": 83296,
+        "guid": "d9e898039481190f",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera008_Transition_Camp3Cameras1",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 83364,
+        "guid": "8dd32b80c8586230",
+        "typeclass": "0xAAF56F81",
+        "semantics": "Camera_spline",
+        "size": 892,
+        "name": "Camera011_SPLINE",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00005194",
+        "f18": "0x0DF00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 20884,
+          "f18": "0x0DF00000",
+          "spline_point_count": 3,
+          "spline_points": [
+            {
+              "x": 37.23341751098633,
+              "y": 229.59405517578125,
+              "z": -33.302574157714844
+            },
+            {
+              "x": 5.327104091644287,
+              "y": 220.63348388671875,
+              "z": -33.24904251098633
+            },
+            {
+              "x": -1.1387490034103394,
+              "y": 189.6846160888672,
+              "z": -27.398645401000977
+            }
+          ]
+        }
+      },
+      {
+        "sct_offset": 84256,
+        "guid": "0dc1ddcc373c4e1b",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera011_CameraDummyP_014",
+        "position": {
+          "x": 14.0,
+          "y": 333.0,
+          "z": -39.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 84304,
+        "guid": "0dc1ddcc9b2f9f8d",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera011_CameraDummy_014",
+        "position": {
+          "x": 6.0,
+          "y": 313.0,
+          "z": -32.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 84352,
+        "guid": "0dc1ddcc9ec5831d",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera011_CameraDummyP_013",
+        "position": {
+          "x": 7.0,
+          "y": 302.0,
+          "z": -39.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 84400,
+        "guid": "0dc1ddcce2afbd0e",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera011_CameraDummy_013",
+        "position": {
+          "x": 0.0,
+          "y": 278.0,
+          "z": -33.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 84448,
+        "guid": "0dc1ddcc518a9e9e",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera011_CameraDummyP_012",
+        "position": {
+          "x": 13.0,
+          "y": 271.0,
+          "z": -36.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 84496,
+        "guid": "0dc1ddcc05f04ccf",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera011_CameraDummy_012",
+        "position": {
+          "x": 22.0,
+          "y": 250.0,
+          "z": -28.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 84544,
+        "guid": "0dc1ddccaaec2b5f",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera011_CameraDummyP_011",
+        "position": {
+          "x": 43.0,
+          "y": 264.0,
+          "z": -36.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 84592,
+        "guid": "0dc1ddcc169094af",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera011_CameraDummy_011",
+        "position": {
+          "x": 54.0,
+          "y": 246.0,
+          "z": -27.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 84640,
+        "guid": "0dc1ddccd69d723f",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera011_CameraDummyP_010",
+        "position": {
+          "x": 72.0,
+          "y": 246.0,
+          "z": -35.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 84688,
+        "guid": "0dc1ddcc1e60b81f",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera011_CameraDummy_010",
+        "position": {
+          "x": 74.0,
+          "y": 222.0,
+          "z": -27.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 84736,
+        "guid": "0dc1ddcc0d9e723f",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera011_CameraDummyP_009",
+        "position": {
+          "x": 66.0,
+          "y": 210.0,
+          "z": -32.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 84784,
+        "guid": "0dc1ddcc5560b81f",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera011_CameraDummy_009",
+        "position": {
+          "x": 67.0,
+          "y": 184.0,
+          "z": -21.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 84832,
+        "guid": "0dc1ddcc70694c2a",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera011_CameraDummyP_008",
+        "position": {
+          "x": 69.0,
+          "y": 175.0,
+          "z": -25.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 84880,
+        "guid": "0dc1ddcca0952515",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera011_CameraDummy_008",
+        "position": {
+          "x": 71.0,
+          "y": 151.0,
+          "z": -15.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 84928,
+        "guid": "0dc1ddccd38240a8",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera011_CameraDummyP_007",
+        "position": {
+          "x": 67.0,
+          "y": 155.0,
+          "z": -22.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 84976,
+        "guid": "0dc1ddcceb24f853",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera011_CameraDummy_007",
+        "position": {
+          "x": 72.0,
+          "y": 133.0,
+          "z": -13.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 85024,
+        "guid": "0dc1ddccea7745af",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera011_CameraDummy_006",
+        "position": {
+          "x": 50.0,
+          "y": 113.0,
+          "z": -12.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 85072,
+        "guid": "0dc1ddccd25bb35e",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera011_CameraDummyP_006",
+        "position": {
+          "x": 47.0,
+          "y": 141.0,
+          "z": -22.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 85120,
+        "guid": "0dc1ddcc51c8ecb9",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera011_CameraDummyP_005",
+        "position": {
+          "x": 23.0,
+          "y": 146.0,
+          "z": -22.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 85168,
+        "guid": "0dc1ddcc6921ec5c",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera011_CameraDummy_005",
+        "position": {
+          "x": 24.0,
+          "y": 120.0,
+          "z": -11.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 85216,
+        "guid": "0dc1ddcc907e8967",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera011_CameraDummyP_004",
+        "position": {
+          "x": -3.0,
+          "y": 163.0,
+          "z": -22.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 85264,
+        "guid": "0dc1ddcc2876bfb3",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera011_CameraDummy_004",
+        "position": {
+          "x": 6.0,
+          "y": 133.0,
+          "z": -9.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 85312,
+        "guid": "0dc1ddccafd957be",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera011_CameraDummyP_003",
+        "position": {
+          "x": -3.0,
+          "y": 189.0,
+          "z": -28.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 85360,
+        "guid": "0dc1ddcc8720295f",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera011_CameraDummy_003",
+        "position": {
+          "x": 2.0,
+          "y": 167.0,
+          "z": -17.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 85408,
+        "guid": "0dc1ddcc3e07bf69",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera011_CameraDummyP_002",
+        "position": {
+          "x": 5.0,
+          "y": 220.0,
+          "z": -34.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 85456,
+        "guid": "0dc1ddccb6f5dd34",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera011_CameraDummy_002",
+        "position": {
+          "x": -3.0,
+          "y": 197.0,
+          "z": -27.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 85504,
+        "guid": "0dc1ddcc059e723f",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera011_CameraDummyP_001",
+        "position": {
+          "x": 37.0,
+          "y": 229.0,
+          "z": -34.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 85552,
+        "guid": "0dc1ddcc4d60b81f",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera011_CameraDummy_001",
+        "position": {
+          "x": 28.0,
+          "y": 210.0,
+          "z": -27.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 85600,
+        "guid": "0dc1ddcce3bd1362",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera006_007Dummy",
+        "position": {
+          "x": 23.420000076293945,
+          "y": -298.1099853515625,
+          "z": 42.2400016784668
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 85648,
+        "guid": "0dc1ddcc167c27c4",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera006_007DummyP",
+        "position": {
+          "x": 23.440000534057617,
+          "y": -276.4200134277344,
+          "z": 32.33000183105469
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 85696,
+        "guid": "0dc1ddcc702fc00d",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera006_006DummyP",
+        "position": {
+          "x": 23.440000534057617,
+          "y": -276.4200134277344,
+          "z": 32.33000183105469
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 85744,
+        "guid": "0dc1ddcc9017e006",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera006_006Dummy",
+        "position": {
+          "x": 23.420000076293945,
+          "y": -298.1099853515625,
+          "z": 42.2400016784668
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 85792,
+        "guid": "d9e89803956a283a",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera006_Trans002_Camp2Cameras1",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 85860,
+        "guid": "8dd32b80f7464594",
+        "typeclass": "0xAAF56F81",
+        "semantics": "Camera_spline",
+        "size": 892,
+        "name": "Camera006_Camp2_Alt_SPLINECameras1",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00005194",
+        "f18": "0x0DF00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 20884,
+          "f18": "0x0DF00000",
+          "spline_point_count": 2,
+          "spline_points": [
+            {
+              "x": 99.80775451660156,
+              "y": -193.80015563964844,
+              "z": 16.172054290771484
+            },
+            {
+              "x": 86.2477798461914,
+              "y": -201.0384979248047,
+              "z": 17.779434204101562
+            }
+          ]
+        }
+      },
+      {
+        "sct_offset": 86752,
+        "guid": "0dc1ddccca9170b2",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera006_005DummyP",
+        "position": {
+          "x": 19.799999237060547,
+          "y": -255.0,
+          "z": 28.5
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 86800,
+        "guid": "0dc1ddccbd483859",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera006_005Dummy",
+        "position": {
+          "x": 20.799997329711914,
+          "y": -269.5048828125,
+          "z": 38.900001525878906
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 86848,
+        "guid": "0dc1ddcca4cbac04",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera006_004DummyP",
+        "position": {
+          "x": 25.959999084472656,
+          "y": -234.3000030517578,
+          "z": 24.600000381469727
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 86896,
+        "guid": "0dc1ddccaa655602",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera006_004Dummy",
+        "position": {
+          "x": 18.670000076293945,
+          "y": -249.88999938964844,
+          "z": 35.08000183105469
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 86944,
+        "guid": "0dc1ddcc3ef1aead",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera006_003DummyP",
+        "position": {
+          "x": 34.0,
+          "y": -105.0,
+          "z": 4.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 86992,
+        "guid": "0dc1ddcc7778d7d6",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera006_003Dummy",
+        "position": {
+          "x": 36.0,
+          "y": -126.0,
+          "z": 13.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 87040,
+        "guid": "0dc1ddccb80c1482",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera006_002DummyP",
+        "position": {
+          "x": 62.0,
+          "y": -116.0,
+          "z": 4.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 87088,
+        "guid": "0dc1ddcc22a32aec",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera006_001DummyP",
+        "position": {
+          "x": 86.0,
+          "y": -113.0,
+          "z": 4.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 87136,
+        "guid": "0dc1ddcc34060a41",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera006_002Dummy",
+        "position": {
+          "x": 50.0,
+          "y": -133.0,
+          "z": 15.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 87184,
+        "guid": "0dc1ddcc695115f6",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 48,
+        "name": "Camera006_001Dummy",
+        "position": {
+          "x": 76.0,
+          "y": -136.0,
+          "z": 15.0
+        },
+        "rotation": null,
+        "f14": "0x000052A4",
+        "f18": "0x00C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21156,
+          "f18": "0x00C00000"
+        }
+      },
+      {
+        "sct_offset": 87232,
+        "guid": "b037460220ed8cb4",
+        "typeclass": "0xD16E669F",
+        "semantics": "Camera_barrier",
+        "size": 96,
+        "name": "Camera006_Camp2_Alt_SPLINE_Barrier",
+        "position": {
+          "x": 93.739990234375,
+          "y": -108.49879455566406,
+          "z": 3.1868669986724854
+        },
+        "rotation": {
+          "yaw_rad": 1.1799999475479126,
+          "yaw_deg": 67.60901689740847
+        },
+        "f14": "0x0000452C",
+        "f18": "0x01800000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 17708,
+          "f18": "0x01800000"
+        }
+      },
+      {
+        "sct_offset": 87328,
+        "guid": "9f2f6d29b108f33d",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 124,
+        "name": "Camera006_COND_PLY1A",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00005930",
+        "f18": "0x01F00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 22832,
+          "f18": "0x01F00000"
+        }
+      },
+      {
+        "sct_offset": 87452,
+        "guid": "3f375b263f2e26d0",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 80,
+        "name": "Camera006_COND_COOPA",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00005A7C",
+        "f18": "0x01400000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 23164,
+          "f18": "0x01400000"
+        }
+      },
+      {
+        "sct_offset": 87532,
+        "guid": "3f375b26199042e1",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 80,
+        "name": "Camera004_Camp2_COND_COOP_Transistion",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00005A7C",
+        "f18": "0x01400000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 23164,
+          "f18": "0x01400000"
+        }
+      },
+      {
+        "sct_offset": 87612,
+        "guid": "d9e89803c8a70f0b",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera004_Transition_Camp2_Sph",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 87680,
+        "guid": "0b783d58c557422a",
+        "typeclass": "0x383844BE",
+        "semantics": "Door_barrier",
+        "size": 76,
+        "name": "Camera009_DoorBarrier",
+        "position": {
+          "x": -114.38819885253906,
+          "y": 39.73271179199219,
+          "z": 0.3311629891395569
+        },
+        "rotation": null,
+        "f14": "0x00005B2C",
+        "f18": "0x01300000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 23340,
+          "f18": "0x01300000"
+        }
+      },
+      {
+        "sct_offset": 87756,
+        "guid": "4230ae420d751551",
+        "typeclass": "0x93CA7B3E",
+        "semantics": "Camera_trigger",
+        "size": 84,
+        "name": "Camera017T_Counter_PLY2_OFF",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00005BF8",
+        "f18": "0x01500000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 23544,
+          "f18": "0x01500000"
+        }
+      },
+      {
+        "sct_offset": 87840,
+        "guid": "4230ae42b2e9504e",
+        "typeclass": "0x93CA7B3E",
+        "semantics": "Camera_trigger",
+        "size": 84,
+        "name": "Camera017T_Counter_PLY1_OFF",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00005BF8",
+        "f18": "0x01500000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 23544,
+          "f18": "0x01500000"
+        }
+      },
+      {
+        "sct_offset": 87924,
+        "guid": "283b44f8c89bf723",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 88,
+        "name": "Camera017T_Counter_COMPARE_OFF",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00005FD8",
+        "f18": "0x01600000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 24536,
+          "f18": "0x01600000"
+        }
+      },
+      {
+        "sct_offset": 88012,
+        "guid": "283b44f80adbc033",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 88,
+        "name": "Camera017T_Counter_COMPARE_ON",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00005FD8",
+        "f18": "0x01600000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 24536,
+          "f18": "0x01600000"
+        }
+      },
+      {
+        "sct_offset": 88100,
+        "guid": "4230ae420fb3e896",
+        "typeclass": "0x93CA7B3E",
+        "semantics": "Camera_trigger",
+        "size": 84,
+        "name": "Camera017T_Counter_PLY2_ON",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00005BF8",
+        "f18": "0x01500000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 23544,
+          "f18": "0x01500000"
+        }
+      },
+      {
+        "sct_offset": 88184,
+        "guid": "4230ae42744efd8e",
+        "typeclass": "0x93CA7B3E",
+        "semantics": "Camera_trigger",
+        "size": 84,
+        "name": "Camera017T_Counter_PLY1_ON",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00005BF8",
+        "f18": "0x01500000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 23544,
+          "f18": "0x01500000"
+        }
+      },
+      {
+        "sct_offset": 88268,
+        "guid": "78a8e82fe9950321",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 432,
+        "name": "REVIEWED_Camera017T_TrigPlane_PLY2",
+        "position": {
+          "x": -46.47153091430664,
+          "y": 671.5810546875,
+          "z": -20.230365753173828
+        },
+        "rotation": null,
+        "f14": "0x00006088",
+        "f18": "0x06C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "corner2": {
+            "x": -46.47153091430664,
+            "y": 671.5810546875,
+            "z": -40.23036575317383
+          },
+          "f14": 24712,
+          "f18": "0x06C00000"
+        }
+      },
+      {
+        "sct_offset": 88700,
+        "guid": "78a8e82fd2260247",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 432,
+        "name": "REVIEWED_Camera017T_TrigPlane_PLY1",
+        "position": {
+          "x": -46.47153091430664,
+          "y": 671.5810546875,
+          "z": -20.230365753173828
+        },
+        "rotation": null,
+        "f14": "0x00006088",
+        "f18": "0x06C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "corner2": {
+            "x": -46.47153091430664,
+            "y": 671.5810546875,
+            "z": -40.23036575317383
+          },
+          "f14": 24712,
+          "f18": "0x06C00000"
+        }
+      },
+      {
+        "sct_offset": 89132,
+        "guid": "b037460212a0ec79",
+        "typeclass": "0xD16E669F",
+        "semantics": "Camera_barrier",
+        "size": 96,
+        "name": "Camera017T_Barrier",
+        "position": {
+          "x": -51.61273193359375,
+          "y": 662.8643188476562,
+          "z": -40.109642028808594
+        },
+        "rotation": {
+          "yaw_rad": -1.0499999523162842,
+          "yaw_deg": -60.16056582540424
+        },
+        "f14": "0x0000452C",
+        "f18": "0x01800000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 17708,
+          "f18": "0x01800000"
+        }
+      },
+      {
+        "sct_offset": 89228,
+        "guid": "9f2f6d291db93a66",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 124,
+        "name": "Camera016_COND_PLY2",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00005930",
+        "f18": "0x01F00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 22832,
+          "f18": "0x01F00000"
+        }
+      },
+      {
+        "sct_offset": 89352,
+        "guid": "9f2f6d29be08f0d6",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 124,
+        "name": "Camera016_COND_PLY1",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00005930",
+        "f18": "0x01F00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 22832,
+          "f18": "0x01F00000"
+        }
+      },
+      {
+        "sct_offset": 89476,
+        "guid": "3f375b26b8a713ed",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 80,
+        "name": "Camera016_COND_COOP",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00005A7C",
+        "f18": "0x01400000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 23164,
+          "f18": "0x01400000"
+        }
+      },
+      {
+        "sct_offset": 89556,
+        "guid": "9f2f6d293baf3194",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 124,
+        "name": "Camera006_COND_PLY2",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00005930",
+        "f18": "0x01F00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 22832,
+          "f18": "0x01F00000"
+        }
+      },
+      {
+        "sct_offset": 89680,
+        "guid": "9f2f6d29d00251bf",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 124,
+        "name": "Camera006_COND_PLY1",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00005930",
+        "f18": "0x01F00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 22832,
+          "f18": "0x01F00000"
+        }
+      },
+      {
+        "sct_offset": 89804,
+        "guid": "463a8c1524b6fac5",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 196,
+        "name": "Camera006_COND_Exp",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00005084",
+        "f18": "0x03100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 20612,
+          "f18": "0x03100000"
+        }
+      },
+      {
+        "sct_offset": 90000,
+        "guid": "3f375b26aa64b79a",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 80,
+        "name": "Camera006_COND_COOP",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00005A7C",
+        "f18": "0x01400000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 23164,
+          "f18": "0x01400000"
+        }
+      },
+      {
+        "sct_offset": 90080,
+        "guid": "d9e89803ce5aacc7",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera001_Transition_Camp1_CUT",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 90148,
+        "guid": "727161031536ff3d",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 76,
+        "name": "Camera004_SetPos_PLY2",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00006328",
+        "f18": "0x01300000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 25384,
+          "f18": "0x01300000"
+        }
+      },
+      {
+        "sct_offset": 90224,
+        "guid": "727161038620998b",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 76,
+        "name": "Camera004_SetPos_PLY1",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00006328",
+        "f18": "0x01300000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 25384,
+          "f18": "0x01300000"
+        }
+      },
+      {
+        "sct_offset": 90300,
+        "guid": "78a8e82f5dd2b060",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 432,
+        "name": "REVIEWED_Camera004_TrigPlane_Camp1",
+        "position": {
+          "x": -86.5400619506836,
+          "y": -306.7453918457031,
+          "z": 43.0
+        },
+        "rotation": null,
+        "f14": "0x00006088",
+        "f18": "0x06C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "corner2": {
+            "x": -59.80984878540039,
+            "y": -320.3651123046875,
+            "z": 43.0
+          },
+          "f14": 24712,
+          "f18": "0x06C00000"
+        }
+      },
+      {
+        "sct_offset": 90732,
+        "guid": "463a8c151ef1b876",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 196,
+        "name": "Camera016_PLY2_set",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00005084",
+        "f18": "0x03100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 20612,
+          "f18": "0x03100000"
+        }
+      },
+      {
+        "sct_offset": 90928,
+        "guid": "78a8e82f5811d3bf",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 432,
+        "name": "REVIEWED_Camera016_TriggerPlane",
+        "position": {
+          "x": -4.573579788208008,
+          "y": 496.0078430175781,
+          "z": -38.349998474121094
+        },
+        "rotation": null,
+        "f14": "0x00006088",
+        "f18": "0x06C00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "corner2": {
+            "x": -32.85786056518555,
+            "y": 524.2921142578125,
+            "z": -38.349998474121094
+          },
+          "f14": 24712,
+          "f18": "0x06C00000"
+        }
+      },
+      {
+        "sct_offset": 91360,
+        "guid": "d9e89803fae4a196",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera017B_Transition_Camp7_Sp",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 91428,
+        "guid": "f645006cf7560d36",
+        "typeclass": "0xAAF56F81",
+        "semantics": "Camera_spline",
+        "size": 92,
+        "name": "Camera017B_Camp7",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000521C",
+        "f18": "0x01700000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21020,
+          "f18": "0x01700000",
+          "spline_point_count": 3212836864,
+          "spline_points": [
+            {
+              "x": 0.25,
+              "y": 7.006492321624085e-45,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          ]
+        }
+      },
+      {
+        "sct_offset": 91520,
+        "guid": "d9e89803ddb48157",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera017C_Transition_Camp7",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 91588,
+        "guid": "f645006ceb24bc89",
+        "typeclass": "0xAAF56F81",
+        "semantics": "Camera_spline",
+        "size": 92,
+        "name": "Camera017C_Camp7_OFFSET",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000521C",
+        "f18": "0x01700000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21020,
+          "f18": "0x01700000",
+          "spline_point_count": 3210286727,
+          "spline_points": [
+            {
+              "x": -0.19499999284744263,
+              "y": 7.006492321624085e-45,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          ]
+        }
+      },
+      {
+        "sct_offset": 91680,
+        "guid": "d9e89803039903a3",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera017B_Transition_Camp7",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 91748,
+        "guid": "06b44cd6db80d363",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 428,
+        "name": "REVIEWED_Camera017B_HumanTrigPlane_Camp7",
+        "position": {
+          "x": -76.98385620117188,
+          "y": 683.8399658203125,
+          "z": -30.486600875854492
+        },
+        "rotation": null,
+        "f14": "0x000047B0",
+        "f18": "0x06B00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "corner2": {
+            "x": -55.053855895996094,
+            "y": 695.8430786132812,
+            "z": -30.486600875854492
+          },
+          "f14": 18352,
+          "f18": "0x06B00000"
+        }
+      },
+      {
+        "sct_offset": 92176,
+        "guid": "f645006c6f7aa098",
+        "typeclass": "0xAAF56F81",
+        "semantics": "Camera_spline",
+        "size": 92,
+        "name": "Camera017B_Camp7_newoffset",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000521C",
+        "f18": "0x01700000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21020,
+          "f18": "0x01700000",
+          "spline_point_count": 3210865541,
+          "spline_points": [
+            {
+              "x": -0.16500000655651093,
+              "y": 7.006492321624085e-45,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          ]
+        }
+      },
+      {
+        "sct_offset": 92268,
+        "guid": "b0374602bb5e5556",
+        "typeclass": "0xD16E669F",
+        "semantics": "Camera_barrier",
+        "size": 96,
+        "name": "Camera011_BarrierA",
+        "position": {
+          "x": -9.376238822937012,
+          "y": 150.1265869140625,
+          "z": -22.263418197631836
+        },
+        "rotation": {
+          "yaw_rad": -0.8799999952316284,
+          "yaw_deg": -50.42028575591845
+        },
+        "f14": "0x0000452C",
+        "f18": "0x01800000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 17708,
+          "f18": "0x01800000"
+        }
+      },
+      {
+        "sct_offset": 92364,
+        "guid": "463a8c15ef194157",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 196,
+        "name": "Camera011_Exp_TrigBox_Out",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00005084",
+        "f18": "0x03100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 20612,
+          "f18": "0x03100000"
+        }
+      },
+      {
+        "sct_offset": 92560,
+        "guid": "d9e89803e82b47d9",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera011_Transition_Camp5_MID",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 92628,
+        "guid": "463a8c15783fbb60",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 196,
+        "name": "Camera011_EXP",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00005084",
+        "f18": "0x03100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 20612,
+          "f18": "0x03100000"
+        }
+      },
+      {
+        "sct_offset": 92824,
+        "guid": "d9e898032d14936a",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera022_Transition_Camp5",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 92892,
+        "guid": "06b44cd60921cd20",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 428,
+        "name": "REVIEWED_Camera022_HumanTrigPlane_Camp5",
+        "position": {
+          "x": -16.66924476623535,
+          "y": 225.9462127685547,
+          "z": 6.218730926513672
+        },
+        "rotation": null,
+        "f14": "0x000047B0",
+        "f18": "0x06B00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "corner2": {
+            "x": -16.66924476623535,
+            "y": 225.9462127685547,
+            "z": -33.78126907348633
+          },
+          "f14": 18352,
+          "f18": "0x06B00000"
+        }
+      },
+      {
+        "sct_offset": 93320,
+        "guid": "f645006cc9a908aa",
+        "typeclass": "0xAAF56F81",
+        "semantics": "Camera_spline",
+        "size": 92,
+        "name": "Camera022_Camp5",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000521C",
+        "f18": "0x01700000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21020,
+          "f18": "0x01700000",
+          "spline_point_count": 3201394803,
+          "spline_points": [
+            {
+              "x": 0.07000000029802322,
+              "y": 4.203895392974451e-45,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          ]
+        }
+      },
+      {
+        "sct_offset": 93412,
+        "guid": "d9e8980311c2d834",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera021_Transition_Camp3",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 93480,
+        "guid": "06b44cd67f051ed8",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 428,
+        "name": "REVIEWED_Camera021_HumanTrigPlane_Camp3",
+        "position": {
+          "x": -85.77429962158203,
+          "y": -20.339500427246094,
+          "z": 10.5
+        },
+        "rotation": null,
+        "f14": "0x000047B0",
+        "f18": "0x06B00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "corner2": {
+            "x": -66.49066162109375,
+            "y": 2.641819953918457,
+            "z": 10.5
+          },
+          "f14": 18352,
+          "f18": "0x06B00000"
+        }
+      },
+      {
+        "sct_offset": 93908,
+        "guid": "f645006c010251f4",
+        "typeclass": "0xAAF56F81",
+        "semantics": "Camera_spline",
+        "size": 92,
+        "name": "Camera021_Camp3",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000521C",
+        "f18": "0x01700000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21020,
+          "f18": "0x01700000",
+          "spline_point_count": 3179752194,
+          "spline_points": [
+            {
+              "x": 0.6200000047683716,
+              "y": 0.0,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          ]
+        }
+      },
+      {
+        "sct_offset": 94000,
+        "guid": "d9e89803ac1b856c",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera020_Transition003_Camp8",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 94068,
+        "guid": "d9e8980340d93992",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera020_Transition002_Camp8",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 94136,
+        "guid": "d9e89803c07dad2c",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera020_Transition_Camp8",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 94204,
+        "guid": "06b44cd6c090e521",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 428,
+        "name": "REVIEWED_Camera020_HumanTrigPlane_Camp8",
+        "position": {
+          "x": 160.0,
+          "y": 835.0,
+          "z": 40.0
+        },
+        "rotation": null,
+        "f14": "0x000047B0",
+        "f18": "0x06B00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "corner2": {
+            "x": 160.0,
+            "y": 835.0,
+            "z": -10.0
+          },
+          "f14": 18352,
+          "f18": "0x06B00000"
+        }
+      },
+      {
+        "sct_offset": 94632,
+        "guid": "eb45ab11c93b8428",
+        "typeclass": "0xAAF56F81",
+        "semantics": "Camera_spline",
+        "size": 92,
+        "name": "Camera020_Camp8_BATTLE",
+        "position": {
+          "x": 50.0,
+          "y": 5.0,
+          "z": 20.0
+        },
+        "rotation": null,
+        "f14": "0x000063B8",
+        "f18": "0x01700000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 25528,
+          "f18": "0x01700000"
+        }
+      },
+      {
+        "sct_offset": 94724,
+        "guid": "017bc78dc8b70754",
+        "typeclass": "0xAAF56F81",
+        "semantics": "Camera_spline",
+        "size": 108,
+        "name": "Camera020_Camp8",
+        "position": {
+          "x": 50.0,
+          "y": 3.0,
+          "z": 1.401298464324817e-45
+        },
+        "rotation": null,
+        "f14": "0x00006440",
+        "f18": "0x01B00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 25664,
+          "f18": "0x01B00000"
+        }
+      },
+      {
+        "sct_offset": 94832,
+        "guid": "b037460244f45983",
+        "typeclass": "0xD16E669F",
+        "semantics": "Camera_barrier",
+        "size": 96,
+        "name": "Camera020_Barrier",
+        "position": {
+          "x": 188.0,
+          "y": 770.0,
+          "z": -10.0
+        },
+        "rotation": {
+          "yaw_rad": -1.570796012878418,
+          "yaw_deg": -89.99998211675063
+        },
+        "f14": "0x0000452C",
+        "f18": "0x01800000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 17708,
+          "f18": "0x01800000"
+        }
+      },
+      {
+        "sct_offset": 94928,
+        "guid": "d9e89803af4d76da",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera019_Transition_Camp7",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 94996,
+        "guid": "06b44cd68bfe4448",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 428,
+        "name": "REVIEWED_Camera019_HumanTrigPlane_Camp7",
+        "position": {
+          "x": 101.05447387695312,
+          "y": 693.989501953125,
+          "z": 25.0
+        },
+        "rotation": null,
+        "f14": "0x000047B0",
+        "f18": "0x06B00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "corner2": {
+            "x": 101.05447387695312,
+            "y": 693.989501953125,
+            "z": -15.0
+          },
+          "f14": 18352,
+          "f18": "0x06B00000"
+        }
+      },
+      {
+        "sct_offset": 95424,
+        "guid": "017bc78dcb640998",
+        "typeclass": "0xAAF56F81",
+        "semantics": "Camera_spline",
+        "size": 108,
+        "name": "Camera019_Camp7",
+        "position": {
+          "x": 50.0,
+          "y": 5.0,
+          "z": 0.0
+        },
+        "rotation": null,
+        "f14": "0x00006440",
+        "f18": "0x01B00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 25664,
+          "f18": "0x01B00000"
+        }
+      },
+      {
+        "sct_offset": 95532,
+        "guid": "d9e89803c7f574a3",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera018_Transition_Camp7",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 95600,
+        "guid": "06b44cd62b898f10",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 428,
+        "name": "REVIEWED_Camera018_HumanTrigPlane_Camp7",
+        "position": {
+          "x": 2.806691884994507,
+          "y": 719.2066650390625,
+          "z": 0.0
+        },
+        "rotation": null,
+        "f14": "0x000047B0",
+        "f18": "0x06B00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "corner2": {
+            "x": 2.806691884994507,
+            "y": 719.2066650390625,
+            "z": -40.0
+          },
+          "f14": 18352,
+          "f18": "0x06B00000"
+        }
+      },
+      {
+        "sct_offset": 96028,
+        "guid": "f645006cb3e9fdda",
+        "typeclass": "0xAAF56F81",
+        "semantics": "Camera_spline",
+        "size": 92,
+        "name": "Camera018_Camp7",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000521C",
+        "f18": "0x01700000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21020,
+          "f18": "0x01700000",
+          "spline_point_count": 3212836864,
+          "spline_points": [
+            {
+              "x": 0.0,
+              "y": 7.006492321624085e-45,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          ]
+        }
+      },
+      {
+        "sct_offset": 96120,
+        "guid": "d9e898038b1c2656",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera017_Transition002_Camp7",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 96188,
+        "guid": "d9e89803dfac708e",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera017_Transition_Camp7",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 96256,
+        "guid": "06b44cd6cb4fcd5b",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 428,
+        "name": "REVIEWED_Camera017_HumanTrigPlane_Camp7",
+        "position": {
+          "x": -126.57036590576172,
+          "y": 648.1845092773438,
+          "z": -20.0
+        },
+        "rotation": null,
+        "f14": "0x000047B0",
+        "f18": "0x06B00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "corner2": {
+            "x": -126.57036590576172,
+            "y": 648.1845092773438,
+            "z": -60.0
+          },
+          "f14": 18352,
+          "f18": "0x06B00000"
+        }
+      },
+      {
+        "sct_offset": 96684,
+        "guid": "f645006c9b7f71c1",
+        "typeclass": "0xAAF56F81",
+        "semantics": "Camera_spline",
+        "size": 92,
+        "name": "Camera017_Camp7",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000521C",
+        "f18": "0x01700000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21020,
+          "f18": "0x01700000",
+          "spline_point_count": 3212836864,
+          "spline_points": [
+            {
+              "x": 0.25,
+              "y": 7.006492321624085e-45,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          ]
+        }
+      },
+      {
+        "sct_offset": 96776,
+        "guid": "d9e89803c3327833",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera016_Transition002_Camp7",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 96844,
+        "guid": "d9e8980395c7b4cc",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera016_Transition_Camp7",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 96912,
+        "guid": "8dd32b80257aeded",
+        "typeclass": "0xAAF56F81",
+        "semantics": "Camera_spline",
+        "size": 892,
+        "name": "Camera016_Camp7",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00005194",
+        "f18": "0x0DF00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 20884,
+          "f18": "0x0DF00000",
+          "spline_point_count": 5,
+          "spline_points": [
+            {
+              "x": -25.9556884765625,
+              "y": 491.9416198730469,
+              "z": -51.50719451904297
+            },
+            {
+              "x": -45.7663459777832,
+              "y": 540.4092407226562,
+              "z": -51.50719451904297
+            },
+            {
+              "x": -93.97149658203125,
+              "y": 560.8701171875,
+              "z": -51.50719451904297
+            },
+            {
+              "x": -59.85435104370117,
+              "y": 624.3214721679688,
+              "z": -51.50719451904297
+            },
+            {
+              "x": -81.825439453125,
+              "y": 642.9174194335938,
+              "z": -51.50719451904297
+            }
+          ]
+        }
+      },
+      {
+        "sct_offset": 97804,
+        "guid": "d9e8980389b6a171",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera015_Transition_Camp5",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 97872,
+        "guid": "06b44cd679bbd2c9",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 428,
+        "name": "REVIEWED_Camera015_HumanTrigPlane_Camp5",
+        "position": {
+          "x": -6.021120071411133,
+          "y": 340.1803283691406,
+          "z": -5.0
+        },
+        "rotation": null,
+        "f14": "0x000047B0",
+        "f18": "0x06B00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "corner2": {
+            "x": -6.021120071411133,
+            "y": 340.1803283691406,
+            "z": -45.0
+          },
+          "f14": 18352,
+          "f18": "0x06B00000"
+        }
+      },
+      {
+        "sct_offset": 98300,
+        "guid": "8dd32b80ed733651",
+        "typeclass": "0xAAF56F81",
+        "semantics": "Camera_spline",
+        "size": 892,
+        "name": "Camera015_Camp5",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00005194",
+        "f18": "0x0DF00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 20884,
+          "f18": "0x0DF00000",
+          "spline_point_count": 3,
+          "spline_points": [
+            {
+              "x": 9.981292724609375,
+              "y": 313.14593505859375,
+              "z": -39.576927185058594
+            },
+            {
+              "x": 14.745925903320312,
+              "y": 333.993408203125,
+              "z": -38.714393615722656
+            },
+            {
+              "x": 26.024330139160156,
+              "y": 357.0513610839844,
+              "z": -36.37895965576172
+            }
+          ]
+        }
+      },
+      {
+        "sct_offset": 99192,
+        "guid": "463a8c153831a6e3",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 196,
+        "name": "Camera013_SettingQF_Exp08",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00005084",
+        "f18": "0x03100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 20612,
+          "f18": "0x03100000"
+        }
+      },
+      {
+        "sct_offset": 99388,
+        "guid": "2858a0489e370f2b",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 60,
+        "name": "Camera013_SetQF_SpawnedCaveAI",
+        "position": null,
+        "rotation": null,
+        "f14": "0x000064C8",
+        "f18": "0x00F00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 25800,
+          "f18": "0x00F00000"
+        }
+      },
+      {
+        "sct_offset": 99448,
+        "guid": "dc654e4fc61a5834",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 204,
+        "name": "Camera013_QF_SpawnedCaveAI",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00006604",
+        "f18": "0x03300000",
+        "f1C": "0x00000000",
+        "extra": {
+          "corner2": {
+            "x": 8.271289421637357e-25,
+            "y": 0.0,
+            "z": -1.0
+          },
+          "f14": 26116,
+          "f18": "0x03300000"
+        }
+      },
+      {
+        "sct_offset": 99652,
+        "guid": "8bf21d671c320582",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 68,
+        "name": "Camera013_QF_CHOKE_POINT",
+        "position": null,
+        "rotation": null,
+        "f14": "0x00006864",
+        "f18": "0x01100000",
+        "f1C": "0x0006C228",
+        "extra": {
+          "f14": 26724,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 99720,
+        "guid": "06b44cd6696878d3",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 428,
+        "name": "REVIEWED_Camera013_HumanTrigPlane_Camp5",
+        "position": {
+          "x": 64.72428894042969,
+          "y": 247.5227813720703,
+          "z": 4.466606140136719
+        },
+        "rotation": null,
+        "f14": "0x000047B0",
+        "f18": "0x06B00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "corner2": {
+            "x": 64.72428894042969,
+            "y": 247.5227813720703,
+            "z": -35.53339385986328
+          },
+          "f14": 18352,
+          "f18": "0x06B00000"
+        }
+      },
+      {
+        "sct_offset": 100148,
+        "guid": "d9e89803096f8694",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera011_Transition002_Camp5",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 100216,
+        "guid": "d9e8980328dfd58b",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera011_Transition_Camp5_CUT",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 100284,
+        "guid": "b03746027e1fc71c",
+        "typeclass": "0xD16E669F",
+        "semantics": "Camera_barrier",
+        "size": 96,
+        "name": "Camera011_Barrier",
+        "position": {
+          "x": 48.0,
+          "y": 123.0,
+          "z": -25.0
+        },
+        "rotation": {
+          "yaw_rad": -0.08726699650287628,
+          "yaw_deg": -5.000030596111094
+        },
+        "f14": "0x0000452C",
+        "f18": "0x01800000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 17708,
+          "f18": "0x01800000"
+        }
+      },
+      {
+        "sct_offset": 100380,
+        "guid": "d9e8980373a10985",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera010_Transition_Camp3",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 100448,
+        "guid": "06b44cd687f5301b",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 428,
+        "name": "REVIEWED_Camera010_HumanTrigPlane_Camp3",
+        "position": {
+          "x": -89.07038879394531,
+          "y": 51.81486511230469,
+          "z": 20.391067504882812
+        },
+        "rotation": null,
+        "f14": "0x000047B0",
+        "f18": "0x06B00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "corner2": {
+            "x": -89.07038879394531,
+            "y": 51.81486511230469,
+            "z": 0.3910680115222931
+          },
+          "f14": 18352,
+          "f18": "0x06B00000"
+        }
+      },
+      {
+        "sct_offset": 100876,
+        "guid": "8dd32b805ffa2c9d",
+        "typeclass": "0xAAF56F81",
+        "semantics": "Camera_spline",
+        "size": 892,
+        "name": "Camera010_Camp3",
+        "position": {
+          "x": 50.0,
+          "y": 5.0,
+          "z": 0.0
+        },
+        "rotation": null,
+        "f14": "0x00005194",
+        "f18": "0x0DF00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 20884,
+          "f18": "0x0DF00000"
+        }
+      },
+      {
+        "sct_offset": 101768,
+        "guid": "d9e8980309b0aaf2",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera009_Transition_Camp3",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 101836,
+        "guid": "06b44cd61ffca2ef",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 428,
+        "name": "REVIEWED_Camera009_HumanTrigPlane_Camp3",
+        "position": {
+          "x": -127.62709045410156,
+          "y": -49.700687408447266,
+          "z": 30.0
+        },
+        "rotation": null,
+        "f14": "0x000047B0",
+        "f18": "0x06B00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "corner2": {
+            "x": -127.62709045410156,
+            "y": -49.700687408447266,
+            "z": -10.0
+          },
+          "f14": 18352,
+          "f18": "0x06B00000"
+        }
+      },
+      {
+        "sct_offset": 102264,
+        "guid": "f645006c0945f5a3",
+        "typeclass": "0xAAF56F81",
+        "semantics": "Camera_spline",
+        "size": 92,
+        "name": "Camera009_Camp3",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000521C",
+        "f18": "0x01700000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21020,
+          "f18": "0x01700000",
+          "spline_point_count": 3210707097,
+          "spline_points": [
+            {
+              "x": 0.3348039984703064,
+              "y": 0.0,
+              "z": 1.6950106224472987e-41
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          ]
+        }
+      },
+      {
+        "sct_offset": 102356,
+        "guid": "d9e89803575105a3",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera008_Transition_Camp3",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 102424,
+        "guid": "06b44cd677f8ea91",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 428,
+        "name": "REVIEWED_Camera008_TrigPlane_Camp3",
+        "position": {
+          "x": 19.030275344848633,
+          "y": -169.01885986328125,
+          "z": 40.0
+        },
+        "rotation": null,
+        "f14": "0x000047B0",
+        "f18": "0x06B00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "corner2": {
+            "x": 19.030275344848633,
+            "y": -169.01885986328125,
+            "z": 0.0
+          },
+          "f14": 18352,
+          "f18": "0x06B00000"
+        }
+      },
+      {
+        "sct_offset": 102852,
+        "guid": "f645006cfb158f6f",
+        "typeclass": "0xAAF56F81",
+        "semantics": "Camera_spline",
+        "size": 92,
+        "name": "Camera008_Camp3",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000521C",
+        "f18": "0x01700000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21020,
+          "f18": "0x01700000",
+          "spline_point_count": 1048806888,
+          "spline_points": [
+            {
+              "x": 0.2504790127277374,
+              "y": 0.0,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          ]
+        }
+      },
+      {
+        "sct_offset": 102944,
+        "guid": "d9e898031c314556",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera007_Transition_Camp2",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 103012,
+        "guid": "06b44cd61ee8e854",
+        "typeclass": "0x04713453",
+        "semantics": "Camera_dummy",
+        "size": 428,
+        "name": "REVIEWED_Camera007_HumanTrigPlane_Camp2",
+        "position": {
+          "x": -39.55003356933594,
+          "y": -238.3751678466797,
+          "z": 65.0
+        },
+        "rotation": null,
+        "f14": "0x000047B0",
+        "f18": "0x06B00000",
+        "f1C": "0x00000000",
+        "extra": {
+          "corner2": {
+            "x": -39.55003356933594,
+            "y": -238.3751678466797,
+            "z": 25.0
+          },
+          "f14": 18352,
+          "f18": "0x06B00000"
+        }
+      },
+      {
+        "sct_offset": 103440,
+        "guid": "f645006c441ded50",
+        "typeclass": "0xAAF56F81",
+        "semantics": "Camera_spline",
+        "size": 92,
+        "name": "Camera007_Camp2",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000521C",
+        "f18": "0x01700000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 21020,
+          "f18": "0x01700000",
+          "spline_point_count": 3201262699,
+          "spline_points": [
+            {
+              "x": 0.3018699884414673,
+              "y": 2.802596928649634e-45,
+              "z": 0.0
+            },
+            {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          ]
+        }
+      },
+      {
+        "sct_offset": 103532,
+        "guid": "d9e898038bd69fd1",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera006_Trans002_Camp3_Alt",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 103600,
+        "guid": "d9e898038f33aba2",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera006_Trans002_Camp3",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 103668,
+        "guid": "d9e89803d895451f",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera006_Trans002_Camp2_Alt",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      },
+      {
+        "sct_offset": 103736,
+        "guid": "d9e898039e55ed3d",
+        "typeclass": "0xDEADBEEF",
+        "semantics": "UI_dialog/instance",
+        "size": 68,
+        "name": "Camera006_Trans002_Camp2",
+        "position": null,
+        "rotation": null,
+        "f14": "0x0000471C",
+        "f18": "0x01100000",
+        "f1C": "0x00000000",
+        "extra": {
+          "f14": 18204,
+          "f18": "0x01100000"
+        }
+      }
+    ]
+  },
+  "ntv": {
+    "count": 142,
+    "entries": [
+      {
+        "index": 0,
+        "offset": 60,
+        "val0": "0x4011B08C",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 1,
+        "offset": 72,
+        "val0": "0xDADF560C",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 2,
+        "offset": 84,
+        "val0": "0x43C1D903",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 3,
+        "offset": 96,
+        "val0": "0xC8E508D9",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 4,
+        "offset": 108,
+        "val0": "0x90BAE60A",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 5,
+        "offset": 120,
+        "val0": "0x2F1D4C21",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 6,
+        "offset": 132,
+        "val0": "0xADD8C42E",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 7,
+        "offset": 144,
+        "val0": "0xBFA1F1BD",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 8,
+        "offset": 156,
+        "val0": "0xBE96080B",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 9,
+        "offset": 168,
+        "val0": "0x5B191E81",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 10,
+        "offset": 180,
+        "val0": "0x41F83515",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 11,
+        "offset": 192,
+        "val0": "0x3896B9C4",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 12,
+        "offset": 204,
+        "val0": "0x565B8CBB",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 13,
+        "offset": 216,
+        "val0": "0x2C16C050",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 14,
+        "offset": 228,
+        "val0": "0xE2E05B5E",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 15,
+        "offset": 240,
+        "val0": "0xC2678B8A",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 16,
+        "offset": 252,
+        "val0": "0xA4AF5371",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 17,
+        "offset": 264,
+        "val0": "0x0F92D7D8",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 18,
+        "offset": 276,
+        "val0": "0x8BE5512C",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 19,
+        "offset": 288,
+        "val0": "0x65B0A029",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 20,
+        "offset": 300,
+        "val0": "0x0A3EC0F1",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 21,
+        "offset": 312,
+        "val0": "0xC076DC7D",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 22,
+        "offset": 324,
+        "val0": "0x0151E47F",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 23,
+        "offset": 336,
+        "val0": "0xFCDD6EBE",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 24,
+        "offset": 348,
+        "val0": "0x36D9DB71",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 25,
+        "offset": 360,
+        "val0": "0x7B65D1DE",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 26,
+        "offset": 372,
+        "val0": "0xB52317FA",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 27,
+        "offset": 384,
+        "val0": "0xFD8D9101",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 28,
+        "offset": 396,
+        "val0": "0xC9FBD7E4",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 29,
+        "offset": 408,
+        "val0": "0x79C96D9F",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 30,
+        "offset": 420,
+        "val0": "0x5B9DE121",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 31,
+        "offset": 432,
+        "val0": "0x2CE72452",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 32,
+        "offset": 444,
+        "val0": "0xB99326B6",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 33,
+        "offset": 456,
+        "val0": "0x5E5F382E",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 34,
+        "offset": 468,
+        "val0": "0xFD9CC265",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 35,
+        "offset": 480,
+        "val0": "0x6924DAE2",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 36,
+        "offset": 492,
+        "val0": "0x1F81C5A9",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 37,
+        "offset": 504,
+        "val0": "0x1D290083",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 38,
+        "offset": 516,
+        "val0": "0xD0447950",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 39,
+        "offset": 528,
+        "val0": "0x99F2E334",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 40,
+        "offset": 540,
+        "val0": "0xA6C5394C",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 41,
+        "offset": 552,
+        "val0": "0x69223227",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 42,
+        "offset": 564,
+        "val0": "0x771FD661",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 43,
+        "offset": 576,
+        "val0": "0xCA3A7CB9",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 44,
+        "offset": 588,
+        "val0": "0xCD09B9C7",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 45,
+        "offset": 600,
+        "val0": "0x51B206AF",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 46,
+        "offset": 612,
+        "val0": "0x658B68C6",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 47,
+        "offset": 624,
+        "val0": "0x00E427F8",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 48,
+        "offset": 636,
+        "val0": "0x5E02B769",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 49,
+        "offset": 648,
+        "val0": "0x9746914B",
+        "val1": "0x0000000C",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 50,
+        "offset": 660,
+        "val0": "0xEC551DFC",
+        "val1": "0x0000000C",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 51,
+        "offset": 672,
+        "val0": "0x30D0D4E9",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 52,
+        "offset": 684,
+        "val0": "0x63AA8F69",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 53,
+        "offset": 696,
+        "val0": "0x52929A19",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 54,
+        "offset": 708,
+        "val0": "0x5ABBB1D8",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 55,
+        "offset": 720,
+        "val0": "0xB62C329B",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 56,
+        "offset": 732,
+        "val0": "0x848D0195",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 57,
+        "offset": 744,
+        "val0": "0x356C7366",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 58,
+        "offset": 756,
+        "val0": "0xFA129A29",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 59,
+        "offset": 768,
+        "val0": "0xBE0FE614",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 60,
+        "offset": 780,
+        "val0": "0xC239460D",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 61,
+        "offset": 792,
+        "val0": "0xE31A2EAE",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 62,
+        "offset": 804,
+        "val0": "0xEA10716E",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 63,
+        "offset": 816,
+        "val0": "0xBBC37988",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 64,
+        "offset": 828,
+        "val0": "0x523B97A5",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 65,
+        "offset": 840,
+        "val0": "0xF4B5F349",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 66,
+        "offset": 852,
+        "val0": "0xCAA64F60",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 67,
+        "offset": 864,
+        "val0": "0x9E0E0C18",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 68,
+        "offset": 876,
+        "val0": "0x09A27BAF",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 69,
+        "offset": 888,
+        "val0": "0xCC79E689",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 70,
+        "offset": 900,
+        "val0": "0xCC0CC403",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 71,
+        "offset": 912,
+        "val0": "0xEFC4B093",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 72,
+        "offset": 924,
+        "val0": "0xC7BED175",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 73,
+        "offset": 936,
+        "val0": "0x8BF390EA",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 74,
+        "offset": 948,
+        "val0": "0x42ED729C",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 75,
+        "offset": 960,
+        "val0": "0x0C3FEC15",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 76,
+        "offset": 972,
+        "val0": "0x4B3E2090",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 77,
+        "offset": 984,
+        "val0": "0xE3BC9CE2",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 78,
+        "offset": 996,
+        "val0": "0x3065B8FA",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 79,
+        "offset": 1008,
+        "val0": "0xE41C377B",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 80,
+        "offset": 1020,
+        "val0": "0x37326A5F",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 81,
+        "offset": 1032,
+        "val0": "0xCCB20762",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 82,
+        "offset": 1044,
+        "val0": "0x2E05A4F6",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 83,
+        "offset": 1056,
+        "val0": "0x481862F4",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 84,
+        "offset": 1068,
+        "val0": "0xCB7F6327",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 85,
+        "offset": 1080,
+        "val0": "0x2BB15D2E",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 86,
+        "offset": 1092,
+        "val0": "0xEBA49B8F",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 87,
+        "offset": 1104,
+        "val0": "0x4339C38C",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 88,
+        "offset": 1116,
+        "val0": "0x1BE07ECD",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 89,
+        "offset": 1128,
+        "val0": "0x5FAB901D",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 90,
+        "offset": 1140,
+        "val0": "0x2B945992",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 91,
+        "offset": 1152,
+        "val0": "0x5D6FB093",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 92,
+        "offset": 1164,
+        "val0": "0x4D6AE03A",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 93,
+        "offset": 1176,
+        "val0": "0xE40688A1",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 94,
+        "offset": 1188,
+        "val0": "0xB968433A",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 95,
+        "offset": 1200,
+        "val0": "0xB4131640",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 96,
+        "offset": 1212,
+        "val0": "0x5CF4F162",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 97,
+        "offset": 1224,
+        "val0": "0x4E1AB8D8",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 98,
+        "offset": 1236,
+        "val0": "0xCC40889B",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 99,
+        "offset": 1248,
+        "val0": "0x57DCF1F2",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 100,
+        "offset": 1260,
+        "val0": "0x4240E669",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 101,
+        "offset": 1272,
+        "val0": "0xC1666E63",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 102,
+        "offset": 1284,
+        "val0": "0x3E85BED0",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 103,
+        "offset": 1296,
+        "val0": "0x9105FF92",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 104,
+        "offset": 1308,
+        "val0": "0x61FBCF7B",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 105,
+        "offset": 1320,
+        "val0": "0x7F64C779",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 106,
+        "offset": 1332,
+        "val0": "0x6FDC79CE",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 107,
+        "offset": 1344,
+        "val0": "0x96850BAF",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 108,
+        "offset": 1356,
+        "val0": "0x8256CE22",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 109,
+        "offset": 1368,
+        "val0": "0xC639146A",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 110,
+        "offset": 1380,
+        "val0": "0xE383814A",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 111,
+        "offset": 1392,
+        "val0": "0x9FDB17EC",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 112,
+        "offset": 1404,
+        "val0": "0x025B50FE",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 113,
+        "offset": 1416,
+        "val0": "0x20331D46",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 114,
+        "offset": 1428,
+        "val0": "0x30A701EE",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 115,
+        "offset": 1440,
+        "val0": "0xA88F7EFE",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 116,
+        "offset": 1452,
+        "val0": "0x127DCE35",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 117,
+        "offset": 1464,
+        "val0": "0x8159306D",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 118,
+        "offset": 1476,
+        "val0": "0xC167EBFC",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 119,
+        "offset": 1488,
+        "val0": "0x11B5EDEC",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 120,
+        "offset": 1500,
+        "val0": "0x4065A007",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 121,
+        "offset": 1512,
+        "val0": "0xAC2A3934",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 122,
+        "offset": 1524,
+        "val0": "0x6FF854CB",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 123,
+        "offset": 1536,
+        "val0": "0x47B3A198",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 124,
+        "offset": 1548,
+        "val0": "0x041E95E8",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 125,
+        "offset": 1560,
+        "val0": "0x9D8E282D",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 126,
+        "offset": 1572,
+        "val0": "0xCB4960D5",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 127,
+        "offset": 1584,
+        "val0": "0xF2660704",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 128,
+        "offset": 1596,
+        "val0": "0x646212B9",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 129,
+        "offset": 1608,
+        "val0": "0x1D5666FE",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 130,
+        "offset": 1620,
+        "val0": "0xE1B87BEB",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 131,
+        "offset": 1632,
+        "val0": "0xD31CF464",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 132,
+        "offset": 1644,
+        "val0": "0xA45C9014",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 133,
+        "offset": 1656,
+        "val0": "0x2FE7DB44",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 134,
+        "offset": 1668,
+        "val0": "0xB7DA7AF5",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 135,
+        "offset": 1680,
+        "val0": "0x3BAB8F95",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 136,
+        "offset": 1692,
+        "val0": "0xD3F41046",
+        "val1": "0x00000004",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 137,
+        "offset": 1704,
+        "val0": "0x11488B06",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 138,
+        "offset": 1716,
+        "val0": "0x638F4A56",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 139,
+        "offset": 1728,
+        "val0": "0x8C9BAB55",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 140,
+        "offset": 1740,
+        "val0": "0x7F8173BE",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      },
+      {
+        "index": 141,
+        "offset": 1752,
+        "val0": "0x390DAF43",
+        "val1": "0x00000000",
+        "val2": "0xFFFFFFFF"
+      }
+    ]
+  },
+  "evt": {
+    "total": 524,
+    "unique_ids": 161
+  },
+  "ste": {
+    "total": 199
+  },
+  "strings": {
+    "total": 3078,
+    "sample": [
+      [
+        5245,
+        "On"
+      ],
+      [
+        97314,
+        "Kill"
+      ],
+      [
+        117896,
+        "Thaw"
+      ],
+      [
+        121344,
+        "Dead"
+      ],
+      [
+        175166,
+        "Died"
+      ],
+      [
+        183482,
+        "Hide"
+      ],
+      [
+        340507,
+        "Off"
+      ],
+      [
+        434839,
+        "Ready"
+      ],
+      [
+        594113,
+        "Shot"
+      ],
+      [
+        1476534,
+        "DamageCylinderObjLevel"
+      ],
+      [
+        1821921,
+        "Print"
+      ],
+      [
+        2447074,
+        "Setup2A_Alert_BB_EVENT_On_11_Dead"
+      ],
+      [
+        2953124,
+        "DamageCylinderObjLevel8"
+      ],
+      [
+        3302281,
+        "mFist"
+      ],
+      [
+        3413104,
+        "Alert"
+      ],
+      [
+        4429659,
+        "DamageCylinderObjLevel9"
+      ],
+      [
+        4507508,
+        "Show"
+      ],
+      [
+        4717320,
+        "Fog08"
+      ],
+      [
+        6321876,
+        "Urg_Camp05_Enemy003_Create2"
+      ],
+      [
+        7075898,
+        "Fog10"
+      ],
+      [
+        7075906,
+        "Fog18"
+      ],
+      [
+        7075945,
+        "Fog01"
+      ],
+      [
+        7075953,
+        "Fog09"
+      ],
+      [
+        7382720,
+        "DamageCylinderObjLevel2"
+      ],
+      [
+        7663055,
+        "ChangeInstant_Setup02_LMS_Theme"
+      ],
+      [
+        7901016,
+        "Torch008"
+      ],
+      [
+        8034875,
+        "Alive"
+      ],
+      [
+        9070093,
+        "Dying"
+      ],
+      [
+        10182089,
+        "mBow"
+      ],
+      [
+        10613824,
+        "Fog11"
+      ],
+      [
+        10613832,
+        "Fog19"
+      ],
+      [
+        10661106,
+        "Checkpoint004_EncounterExp_006"
+      ],
+      [
+        11793068,
+        "Fog20"
+      ],
+      [
+        11793210,
+        "Fog02"
+      ],
+      [
+        11851442,
+        "Torch010"
+      ],
+      [
+        11851450,
+        "Torch018"
+      ],
+      [
+        11851489,
+        "Torch001"
+      ],
+      [
+        11851497,
+        "Torch009"
+      ],
+      [
+        13288857,
+        "DamageCylinderObjLevel3"
+      ],
+      [
+        13431768,
+        "UrgGrunt003_Obj004"
+      ],
+      [
+        14238891,
+        "Reset"
+      ],
+      [
+        14952440,
+        "sauSetPlayerRestart"
+      ],
+      [
+        17689579,
+        "Fog21"
+      ],
+      [
+        17689675,
+        "Fog12"
+      ],
+      [
+        17777140,
+        "Torch011"
+      ],
+      [
+        17777148,
+        "Torch019"
+      ],
+      [
+        18049765,
+        "is On"
+      ],
+      [
+        19023362,
+        "REVIEWED_humanTrigPlane_OFF_PFX002"
+      ],
+      [
+        19428420,
+        "sauPulseControl"
+      ],
+      [
+        19752308,
+        "Torch020"
+      ]
+    ]
+  },
+  "adat_count": 460
+}

@@ -216,3 +216,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Native viewer build output
+cpp/build/
+cpp/*.exe
+cpp/*.obj

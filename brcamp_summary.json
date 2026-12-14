@@ -4,10 +4,10 @@
     "total_size": 23311072,
     "num_files": 631,
     "header_size": 44,
-    "dir_start": 44
+    "dir_start": 40
   },
   "resource_types": {
-    "AMP_AUDIO": 1,
+    "AMP_AUDIO": 2,
     "NM40_NAVMESH": 7,
     "ANIZ_ANIM": 7,
     "PCIM_IMAGE": 31,
@@ -25,8 +25,7 @@
     "BSH_SHADER": 4,
     "ADAT_ANIM": 460,
     "UNKNOWN_BYTES=00000100": 1,
-    "PLAY_PLAYLIST": 2,
-    "UNKNOWN_BYTES=45504300": 1
+    "PLAY_PLAYLIST": 2
   },
   "sct": {
     "version": 13,

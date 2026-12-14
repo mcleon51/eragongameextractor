@@ -37,11 +37,9 @@ def read_wad(path):
       +0x18  zero (u32)
       +0x1C  num_files (u32)
       +0x20  num_files2 (u32, dup)
-      +0x24  header_size (u32)
-      +0x28  scratch u32
-      +0x2C  scratch u32
-      +0x30  directory begins: num_files records of 8 bytes
-             each record: (seq_id u32, resource_header_offset u32)
+      +0x24  directory end / first record offset
+      +0x28  directory begins: num_files records of 8 bytes
+             each record: (resource_header_offset u32, seq_id u32)
       Each resource_header_offset points to a 16-byte resource header:
              (typeflag u32, size u32, data_offset u32, zero u32)
       The resource content lives at data_offset..data_offset+size.
@@ -55,12 +53,12 @@ def read_wad(path):
     total_size = struct.unpack_from("<I", data, 12)[0]
     num_files = struct.unpack_from("<I", data, 28)[0]
     header_size = struct.unpack_from("<I", data, 36)[0]
-    dir_start = header_size  # directory begins at 44
+    dir_start = 0x28
 
     resources = []
     for i in range(num_files):
         d_off = dir_start + i * 8
-        seq_id, hdr_off = struct.unpack_from("<II", data, d_off)
+        hdr_off, seq_id = struct.unpack_from("<II", data, d_off)
         if hdr_off + 16 > len(data):
             resources.append(None)
             continue
@@ -380,7 +378,7 @@ class SCTParser:
 
 # ─── EVT Bytecode Disassembler ─────────────────────────────────────────────────
 
-def disassemble_evt(bytecode, bytecode_offset, string_table):
+def _disassemble_evt_legacy(bytecode, bytecode_offset, string_table):
     """Disassemble EVT bytecode into a list of (offset, mnemonic, args) tuples."""
     lines = []
     pos = 0
@@ -469,6 +467,109 @@ def disassemble_evt(bytecode, bytecode_offset, string_table):
     return lines
 
 
+# Opcode map recovered from the actual VM dispatcher at Eragon.exe:004D1E40.
+# The low two bits select a memory bank; the upper six bits select the operation.
+VM_ZERO_OPERAND = {
+    0x00: "RETURN", 0x08: "LOAD_FRAME", 0x0F: "ADD_I", 0x10: "SUB_I",
+    0x11: "MUL_I", 0x12: "DIV_I", 0x13: "MOD_I", 0x14: "NEG_I",
+    0x15: "INC_I", 0x16: "DEC_I", 0x17: "ADD_F", 0x18: "SUB_F",
+    0x19: "MUL_F", 0x1A: "DIV_F", 0x1C: "NEG_F", 0x1D: "INC_F",
+    0x1E: "DEC_F", 0x1F: "NOT", 0x20: "AND", 0x21: "OR",
+    0x22: "NE_I", 0x23: "EQ_I", 0x24: "LT_I", 0x25: "LE_I",
+    0x26: "GT_I", 0x27: "GE_I", 0x28: "NE_F", 0x29: "EQ_F",
+    0x2A: "LT_F", 0x2B: "LE_F", 0x2C: "GT_F", 0x2D: "GE_F",
+    0x32: "RANDOM", 0x33: "TO_INT", 0x37: "NOP", 0x38: "DEBUG",
+}
+VM_U16_OPERAND = {
+    0x06: "POP_WORDS", 0x07: "RESERVE_WORDS", 0x2E: "JMP_IF",
+    0x2F: "JMP_IF_NOT", 0x30: "JMP", 0x31: "SET_FLAGS",
+    0x34: "ADDRESS", 0x3A: "LOAD", 0x3B: "STORE", 0x3C: "LOAD_INDEXED",
+    0x3D: "STORE_INDEXED",
+}
+VM_U32_OPERAND = {0x0C: "PUSH", 0x35: "SET_GLOBAL", 0x36: "MARK_36",
+                  0x39: "NATIVE", 0x3F: "MARK_3F"}
+VM_PAIR_OPERAND = {
+    0x01: "CALL", 0x02: "CALL_METHOD", 0x03: "CALL_VIRTUAL",
+    0x04: "CALL_BOUND", 0x05: "CALL_BOUND_VIRTUAL", 0x09: "YIELD",
+    0x0A: "COPY_TO", 0x0B: "COPY_FROM", 0x0D: "COPY_INDIRECT_TO",
+    0x0E: "COPY_INDIRECT_FROM", 0x3E: "CALL_NATIVE",
+}
+
+
+def disassemble_evt(bytecode, bytecode_offset=0, string_table=None):
+    """Disassemble stack VM bytecode using the opcode sizes from the game."""
+    lines = []
+    pos = 0
+    while pos < len(bytecode):
+        raw = bytecode[pos]
+        opcode, bank = raw >> 2, raw & 3
+        offset = bytecode_offset + pos
+        size = 1
+        args = ""
+        if opcode in VM_ZERO_OPERAND:
+            mnemonic = VM_ZERO_OPERAND[opcode]
+        elif opcode in VM_U16_OPERAND:
+            mnemonic, size = VM_U16_OPERAND[opcode], 3
+            if pos + size <= len(bytecode):
+                value = struct.unpack_from("<h", bytecode, pos + 1)[0]
+                args = f"{value} (0x{value & 0xFFFF:04X})"
+                if opcode in (0x2E, 0x2F, 0x30):
+                    args += f" -> 0x{offset + value:08X}"
+        elif opcode in VM_U32_OPERAND:
+            mnemonic, size = VM_U32_OPERAND[opcode], 5
+            if pos + size <= len(bytecode):
+                value = struct.unpack_from("<I", bytecode, pos + 1)[0]
+                args = f"0x{value:08X}"
+                if opcode == 0x0C:
+                    args += f" ({struct.unpack_from('<i', bytecode, pos + 1)[0]})"
+        elif opcode in VM_PAIR_OPERAND:
+            mnemonic, size = VM_PAIR_OPERAND[opcode], 5
+            if pos + size <= len(bytecode):
+                first, second = struct.unpack_from("<Hh", bytecode, pos + 1)
+                args = f"0x{first:04X}, {second}"
+        else:
+            mnemonic = f"UNKNOWN_{opcode:02X}"
+        if bank:
+            args = (args + ", " if args else "") + f"bank={bank}"
+        raw_bytes = bytecode[pos:min(pos + size, len(bytecode))].hex(" ")
+        if pos + size > len(bytecode):
+            lines.append((offset, "TRUNCATED", raw_bytes))
+            break
+        lines.append((offset, mnemonic, args + (" ; " if args else "") + raw_bytes))
+        pos += size
+    return lines
+
+
+def decompile_evt(bytecode, bytecode_offset=0):
+    """Produce readable stack-machine pseudocode, preserving branch targets."""
+    expressions = []
+    result = []
+    for offset, mnemonic, args in disassemble_evt(bytecode, bytecode_offset):
+        if mnemonic == "PUSH":
+            expressions.append(args.split()[0])
+            result.append(f"0x{offset:08X}: push {expressions[-1]}")
+        elif mnemonic in ("ADD_I", "SUB_I", "MUL_I", "DIV_I", "MOD_I", "ADD_F",
+                          "SUB_F", "MUL_F", "DIV_F", "EQ_I", "NE_I", "LT_I",
+                          "LE_I", "GT_I", "GE_I", "EQ_F", "NE_F", "LT_F",
+                          "LE_F", "GT_F", "GE_F", "AND", "OR") and len(expressions) >= 2:
+            right, left = expressions.pop(), expressions.pop()
+            symbols = {"ADD_I": "+", "SUB_I": "-", "MUL_I": "*", "DIV_I": "/",
+                       "MOD_I": "%", "ADD_F": "+", "SUB_F": "-", "MUL_F": "*",
+                       "DIV_F": "/", "EQ_I": "==", "NE_I": "!=", "LT_I": "<",
+                       "LE_I": "<=", "GT_I": ">", "GE_I": ">=", "EQ_F": "==",
+                       "NE_F": "!=", "LT_F": "<", "LE_F": "<=", "GT_F": ">",
+                       "GE_F": ">=", "AND": "&&", "OR": "||"}
+            expressions.append(f"({left} {symbols[mnemonic]} {right})")
+            result.append(f"0x{offset:08X}: push {expressions[-1]}")
+        elif mnemonic.startswith("JMP"):
+            result.append(f"0x{offset:08X}: {mnemonic.lower()} {args}")
+        elif mnemonic == "RETURN":
+            result.append(f"0x{offset:08X}: return")
+        else:
+            result.append(f"0x{offset:08X}: {mnemonic.lower()} {args}")
+    return "\n".join(result)
+
+
 # ─── ADAT Parser ────────────────────────────────────────────────────────────────
 
 def parse_adat(content, res_index):
@@ -510,8 +611,9 @@ def main():
     print("=" * 70)
 
     # Read WAD
+    wad_path = sys.argv[1] if len(sys.argv) > 1 else WAD_PATH
     print("\n[1] Reading WAD...")
-    wad_data, wad_info, resources = read_wad(WAD_PATH)
+    wad_data, wad_info, resources = read_wad(wad_path)
     print(f"  Version: {wad_info['version']}")
     print(f"  Total size: {wad_info['total_size']:,} bytes")
     print(f"  Resources: {wad_info['num_files']}")
